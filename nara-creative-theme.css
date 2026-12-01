@@ -1573,3 +1573,78 @@ section {
     font-size: 1.15rem !important;
   }
 }
+
+/* ==========================================================================
+   LANGUAGE SWITCHER (ID / EN)
+   ========================================================================== */
+.floating-actions {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+.lang-switcher {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 2px !important;
+  padding: 3px !important;
+  border-radius: 999px !important;
+  background: #ede9e1 !important;
+  border: 1px solid #dcd6cb !important;
+  flex-shrink: 0 !important;
+}
+.lang-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 32px !important;
+  height: 28px !important;
+  padding: 0 9px !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #6b6860 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  transition: background 0.2s ease, color 0.2s ease !important;
+}
+.lang-btn:hover {
+  color: #282821 !important;
+}
+.lang-btn.active {
+  background: #282821 !important;
+  color: #f5f1e9 !important;
+}
+.lang-switcher.lang-switcher-dark {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+.lang-switcher.lang-switcher-dark .lang-btn {
+  color: rgba(245, 241, 233, 0.72) !important;
+}
+.lang-switcher.lang-switcher-dark .lang-btn:hover {
+  color: #f5f1e9 !important;
+}
+.lang-switcher.lang-switcher-dark .lang-btn.active {
+  background: #f5f1e9 !important;
+  color: #282821 !important;
+}
+.nav-overlay-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+@media (max-width: 480px) {
+  .lang-btn {
+    min-width: 28px !important;
+    height: 26px !important;
+    padding: 0 7px !important;
+    font-size: 10px !important;
+  }
+  .floating-actions {
+    gap: 8px !important;
+  }
+}

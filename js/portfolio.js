@@ -3353,7 +3353,41 @@ function initPortfolio() {
 
   let visibleCount = getInitialCount();
   let currentFilter = 'all';
+  let activeProject = null;
   let modalVideoObserver = null;
+
+  function getLang() {
+    return (window.NARA_LANG === 'en') ? 'en' : 'id';
+  }
+
+  function pt(idStr, enStr) {
+    return getLang() === 'en' ? enStr : idStr;
+  }
+
+  function getCategoryLabel(cat, fallback) {
+    const key = Array.isArray(cat) ? cat[0] : cat;
+    const mapId = {
+      video: 'Video Editing',
+      'ai-ugc': Array.isArray(cat) && cat.includes('ai-motion') ? 'AI UGC & Motion' : 'Video AI UGC',
+      'ai-motion': 'Video AI Motion',
+      design: 'Desain Grafis',
+      'ai-visual': 'Desain Visual AI',
+      ads: 'Periklanan',
+      youtube: 'YouTube',
+      web: 'Website & Landing Page'
+    };
+    const mapEn = {
+      video: 'Video Editing',
+      'ai-ugc': Array.isArray(cat) && cat.includes('ai-motion') ? 'AI UGC & Motion Videos' : 'AI UGC Videos',
+      'ai-motion': 'AI Motion Videos',
+      design: 'Graphic Design',
+      'ai-visual': 'AI Visual Design',
+      ads: 'Advertising',
+      youtube: 'YouTube',
+      web: 'Website & Landing Pages'
+    };
+    return (getLang() === 'en' ? mapEn[key] : mapId[key]) || fallback;
+  }
 
   const showMoreWrap = document.getElementById('show-more-wrap');
 
@@ -3366,8 +3400,8 @@ function initPortfolio() {
     if (remaining > 0) {
       showMoreWrap.innerHTML = `
         <button class="btn-show-more" id="btn-show-more">
-          <span>Show More</span>
-          <span class="show-more-count">(${remaining} more)</span>
+          <span>${pt("Tampilkan Lebih Banyak", "Show More")}</span>
+          <span class="show-more-count">(${remaining} ${pt("lainnya", "more")})</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M6 9l6 6 6-6"/></svg>
         </button>
       `;
@@ -3381,7 +3415,7 @@ function initPortfolio() {
     } else if (visibleCount > baseCount && totalFiltered > baseCount) {
       showMoreWrap.innerHTML = `
         <button class="btn-show-more btn-show-less" id="btn-show-less">
-          <span>Show Less</span>
+          <span>${pt("Tampilkan Lebih Sedikit", "Show Less")}</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M18 15l-6-6-6 6"/></svg>
         </button>
       `;
@@ -3598,10 +3632,10 @@ function initPortfolio() {
           <div class="website-preview-window">
             ${p.websitePreviewImage ? `
               <img class="website-preview-still" src="${p.websitePreviewImage}" alt="Screenshot asli ${projectTitle(p.title)}" loading="lazy" decoding="async">
-              <span class="website-preview-label" aria-hidden="true">SCREENSHOT WEBSITE</span>
+              <span class="website-preview-label" aria-hidden="true">${pt("TAMPILAN WEBSITE", "WEBSITE PREVIEW")}</span>
             ` : `
               <iframe class="website-preview-frame" src="${p.websiteUrl}" loading="lazy" title="Website live ${projectTitle(p.title)}" referrerpolicy="strict-origin-when-cross-origin" aria-hidden="true" tabindex="-1"></iframe>
-              <span class="website-preview-label" aria-hidden="true">WEBSITE LIVE</span>
+              <span class="website-preview-label" aria-hidden="true">${pt("WEBSITE LIVE", "LIVE WEBSITE")}</span>
             `}
           </div>
         ` : isCardVid ? `
@@ -3616,7 +3650,7 @@ function initPortfolio() {
         <span class="collection-open" aria-hidden="true">↗</span>
       </div>
       <div class="project-content">
-        <div class="collection-meta"><span>${p.categoryName}</span><span>${p.items?.length ? p.items.length + ' karya' : (p.internalProject ? 'Internal • VPS' : (p.websiteUrl ? 'Website live' : 'Lihat proyek'))}</span></div>
+        <div class="collection-meta"><span>${getCategoryLabel(p.category, p.categoryName)}</span><span>${p.items?.length ? p.items.length + ' ' + pt('karya', 'works') : (p.internalProject ? 'Internal • VPS' : (p.websiteUrl ? pt('Website live', 'Live website') : pt('Lihat proyek', 'View project')))}</span></div>
         <h3 class="project-title">${projectTitle(p.title)}</h3>
         <p class="project-desc">${p.client}</p>
       </div>
@@ -3732,6 +3766,7 @@ function initPortfolio() {
   // Modal Open Function for Brand Folders & Artwork Assets
   function openModal(project) {
     if (!modalBackdrop || !modalBody) return;
+    activeProject = project;
 
     // Capture exact scroll position before opening modal
     const curY = (window.lenis && typeof window.lenis.scroll === 'number')
@@ -3763,7 +3798,7 @@ function initPortfolio() {
     }
 
     modalBody.innerHTML = `
-      <div class="collection-intro"><span>${project.categoryName} / ${project.client}</span><h2 class="modal-project-title" id="collection-title">${projectTitle(project.title)}</h2><p>${project.items?.length ? project.items.length + ' karya dalam koleksi' : (project.internalProject ? 'Aplikasi internal • VPS' : (project.websiteUrl ? 'Website live' : 'Ringkasan proyek'))}</p></div>
+      <div class="collection-intro"><span>${getCategoryLabel(project.category, project.categoryName)} / ${project.client}</span><h2 class="modal-project-title" id="collection-title">${projectTitle(project.title)}</h2><p>${project.items?.length ? project.items.length + ' ' + pt('karya dalam koleksi', 'works in collection') : (project.internalProject ? pt('Aplikasi internal • VPS', 'Internal app • VPS') : (project.websiteUrl ? pt('Website live', 'Live website') : pt('Ringkasan proyek', 'Project overview')))}</p></div>
       <div class="modal-media" id="modal-main-media" style="position:relative; background:${initialEmbedBg};" onclick="${(!isVideo && !isBunny && !isLiveWebsite) ? `window.openZoomViewerForProject('${project.id}', 0)` : ''}">
         ${isLiveWebsite ? `
           <iframe src="${project.websiteUrl}" title="Website live ${projectTitle(project.title)}" loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; inset:0; width:100%; height:100%; border:0;" allowfullscreen></iframe>
@@ -3775,7 +3810,7 @@ function initPortfolio() {
           <video id="modal-video-player" src="${project.embedVideo}" controls autoplay loop muted preload="metadata" playsinline style="width:100%; height:100%; object-fit:contain; background:#000;"></video>
         ` : `
           <img id="modal-main-image" src="${project.embedVideo}" alt="${projectTitle(project.title)}" loading="lazy" style="${isInitialLogo ? 'object-fit: contain; padding: 2rem; width: 100%; height: 100%;' : ''}">
-          <div class="modal-media-zoom-overlay">Perbesar karya ↗</div>
+          <div class="modal-media-zoom-overlay">${pt('Perbesar karya', 'Zoom artwork')} ↗</div>
         `}
       </div>
       <div class="modal-header-text" style="margin-bottom: 1.5rem;">
@@ -3784,7 +3819,7 @@ function initPortfolio() {
           <div>
             <a href="${project.youtubeUrl}" target="_blank" class="btn btn-primary" style="background:#ff0000; border-color:#ff0000; color:#fff; font-weight:700; font-size:0.95rem; padding:0.7rem 1.3rem; display:inline-flex; align-items:center; gap:0.6rem; text-decoration:none; border-radius:12px; box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3); max-width:100%; word-break:break-word;">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" style="flex-shrink:0;"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              ▶ Kunjungi Channel YouTube ${project.title}
+              ▶ ${pt('Kunjungi Channel YouTube', 'Visit YouTube Channel')} ${project.title}
             </a>
           </div>
         ` : ''}
@@ -3793,7 +3828,7 @@ function initPortfolio() {
       <!-- INSIDE BRAND FOLDER: ARTWORK & VIDEO ITEMS GRID -->
       ${project.items && project.items.length > 0 ? `
         <section class="collection-gallery ${isVideoCollection ? 'is-video-gallery' : 'is-image-gallery'}">
-          <div class="collection-gallery-heading"><h3>Koleksi karya <span>${String(project.items.length).padStart(2, '0')}</span></h3><p>${isVideoCollection ? 'Pilih video untuk memutar' : 'Pilih karya untuk memperbesar'} ↗</p></div>
+          <div class="collection-gallery-heading"><h3>${pt('Koleksi karya', 'Artwork collection')} <span>${String(project.items.length).padStart(2, '0')}</span></h3><p>${isVideoCollection ? pt('Pilih video untuk memutar', 'Select video to play') : pt('Pilih karya untuk memperbesar', 'Select artwork to zoom')} ↗</p></div>
           <div class="modal-items-grid">
             ${project.items.map((item, idx) => {
               const isBunnyItem = item.video && (item.video.includes('mediadelivery.net') || item.video.includes('bunny') || item.video.includes('mediadelivery'));
@@ -3829,25 +3864,25 @@ function initPortfolio() {
 
       <div class="modal-two-col-grid">
         <div style="padding: 1.25rem; background: #f7f7f5; border-radius: 14px; border: 1px solid #e8e8e5;">
-          <h4 style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">Tantangan</h4>
+          <h4 style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">${pt('Tantangan', 'Challenge')}</h4>
           <p style="font-size: 0.88rem; line-height: 1.6; color: #525252;">${cleanPortfolioCopy(project.challenge)}</p>
         </div>
         <div style="padding: 1.25rem; background: #f7f7f5; border-radius: 14px; border: 1px solid #e8e8e5;">
-          <h4 style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">Pendekatan kreatif</h4>
+          <h4 style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">${pt('Pendekatan kreatif', 'Creative approach')}</h4>
           <p style="font-size: 0.88rem; line-height: 1.6; color: #525252;">${cleanPortfolioCopy(project.solution)}</p>
         </div>
       </div>
 
       ${project.category === 'web' ? `
         <section class="website-project-meta" aria-label="Ringkasan proyek website">
-          <div class="website-project-meta__item"><span>ROLE</span><strong>${cleanPortfolioCopy(project.role || 'Website development')}</strong></div>
-          <div class="website-project-meta__item"><span>STACK</span><div class="website-project-stack">${(project.stack || []).map(technology => `<span class="website-project-stack__tag">${cleanPortfolioCopy(technology)}</span>`).join('')}</div></div>
+          <div class="website-project-meta__item"><span>${pt('PERAN', 'ROLE')}</span><strong>${cleanPortfolioCopy(project.role || 'Website development')}</strong></div>
+          <div class="website-project-meta__item"><span>${pt('TEKNOLOGI', 'STACK')}</span><div class="website-project-stack">${(project.stack || []).map(technology => `<span class="website-project-stack__tag">${cleanPortfolioCopy(technology)}</span>`).join('')}</div></div>
           <div class="website-project-meta__item"><span>DEPLOYMENT</span><strong>${cleanPortfolioCopy(project.deployment || (project.websiteUrl ? 'Public website' : 'Internal'))}</strong></div>
-          <div class="website-project-meta__item"><span>LINK</span>${project.websiteUrl ? `<a class="website-project-meta__link" href="${project.websiteUrl}" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a>` : `<strong class="website-project-meta__private">${project.internalProject ? 'Private' : 'No public link'}</strong>`}</div>
+          <div class="website-project-meta__item"><span>${pt('TAUTAN', 'LINK')}</span>${project.websiteUrl ? `<a class="website-project-meta__link" href="${project.websiteUrl}" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a>` : `<strong class="website-project-meta__private">${project.internalProject ? 'Private' : 'No public link'}</strong>`}</div>
         </section>
       ` : `
         <div style="margin-bottom: 0.5rem;">
-          <h4 style="margin-bottom: 0.75rem; font-size: 1rem; font-weight: 600; color: #202020;">Hasil proyek</h4>
+          <h4 style="margin-bottom: 0.75rem; font-size: 1rem; font-weight: 600; color: #202020;">${pt('Hasil proyek', 'Project results')}</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
             ${project.results.map(r => `<li style="display: flex; align-items: flex-start; gap: 0.6rem; color: #525252; font-size: 0.9rem; line-height:1.6;"><span style="color: #555; font-weight: 700;">✓</span> ${cleanPortfolioCopy(r)}</li>`).join('')}
           </ul>
@@ -3983,7 +4018,7 @@ function initPortfolio() {
         const padStyle = itemBg ? 'object-fit: contain; padding: 2rem;' : 'object-fit: contain;';
         mediaContainer.style.background = bg;
         mediaContainer.innerHTML = `<img src="${mediaSrc}" alt="${title}" style="width: 100%; height: 100%; ${padStyle} background: ${bg};">
-        <div class="modal-media-zoom-overlay">🔍 Klik untuk Zoom Fullscreen</div>`;
+        <div class="modal-media-zoom-overlay">🔍 ${pt('Klik untuk Zoom Fullscreen', 'Click for Fullscreen Zoom')}</div>`;
       }
       const modalContentEl = document.querySelector('#project-modal .modal-content');
       if (modalContentEl) {
@@ -4265,6 +4300,7 @@ function initPortfolio() {
   // Modal Close Function with Audio Leak Protection & Scroll Restoration
   function closeModal() {
     if (!modalBackdrop) return;
+    activeProject = null;
     modalBackdrop.classList.remove('active');
 
     if (modalVideoObserver) {
@@ -4317,6 +4353,13 @@ function initPortfolio() {
       }
     });
   }
+
+  window.refreshPortfolioLanguage = function() {
+    renderProjects(currentFilter, true);
+    if (activeProject && modalBackdrop && modalBackdrop.classList.contains('active')) {
+      openModal(activeProject);
+    }
+  };
 
   // Initial Render
   renderProjects('all');
