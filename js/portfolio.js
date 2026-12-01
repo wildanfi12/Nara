@@ -5,6 +5,143 @@
 
 const PROJECTS = [
   {
+    id: "ai-motion-pesan-dari-langit",
+    title: "Pesan Dari Langit",
+    category: "ai-motion",
+    categoryName: "AI Motion Videos",
+    client: "Pesan Dari Langit",
+    metric: "7 Video AI Motion",
+    thumbnail: "assets/pesan-dari-langit/cover.jpg",
+    shortDesc: "Folder AI Motion Videos Pesan Dari Langit — 7 Video AI Motion Storytelling, Visual Sinematik & Animasi Generatif.",
+    fullDesc: "Folder koleksi resmi AI Motion Videos untuk Pesan Dari Langit yang menghadirkan 7 seri video AI motion storytelling sinematik dengan atmosfer visual dramatis, gerakan kamera AI dinamis, color grading sinematik, serta tata suara imersif.",
+    challenge: "Merancang 7 seri video AI motion storytelling Pesan Dari Langit dengan kesinambungan atmosfer visual sinematik, komposisi pencahayaan dramatis, dan narasi emosional yang kuat.",
+    solution: "Produksi video generatif AI beresolusi tinggi yang dipadukan dengan penyuntingan ritmis, tata suara atmosferik, color grading sinematik, serta pemutaran HD instan bebas buffering.",
+    results: [
+      "7 Aset Video AI Motion Storytelling Resmi Terintegrasi di Koleksi Pesan Dari Langit",
+      "Atmosfer visual sinematik & tata suara konsisten lintas episode",
+      "Optimal untuk kampanye media sosial, Instagram Reels, TikTok & YouTube Shorts"
+    ],
+    tools: [
+      "Kling AI",
+      "Runway Gen-3",
+      "Dreamina",
+      "ElevenLabs",
+      "Premiere Pro",
+      "After Effects"
+    ],
+    bunnyVideoId: "08e85f71-d8b0-4add-845c-d9f107c388ef",
+    bunnyLibraryId: "756896",
+    embedVideo: "https://iframe.mediadelivery.net/embed/756896/08e85f71-d8b0-4add-845c-d9f107c388ef",
+    items: [
+      {
+        name: "Pesan Dari Langit — Seri 1",
+        img: "assets/pesan-dari-langit/pesan_1.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/08e85f71-d8b0-4add-845c-d9f107c388ef",
+        desc: "Pesan Dari Langit Seri 1 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 2",
+        img: "assets/pesan-dari-langit/pesan_2.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/4d69b84a-5189-4099-95a3-9e56eb1ad55e",
+        desc: "Pesan Dari Langit Seri 2 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 3",
+        img: "assets/pesan-dari-langit/pesan_3.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/40a7d900-7417-4161-9c4f-dc1d395ac88e",
+        desc: "Pesan Dari Langit Seri 3 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 4",
+        img: "assets/pesan-dari-langit/pesan_4.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/5837c460-58c0-4750-8ff8-9a696d90f7f4",
+        desc: "Pesan Dari Langit Seri 4 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 5",
+        img: "assets/pesan-dari-langit/pesan_5.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/f68fd271-edca-4538-869d-c9b078094af3",
+        desc: "Pesan Dari Langit Seri 5 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 6",
+        img: "assets/pesan-dari-langit/pesan_6.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/08aaf008-6219-4255-a411-4808a5c2fb61",
+        desc: "Pesan Dari Langit Seri 6 — Video AI Motion storytelling sinematik."
+      },
+      {
+        name: "Pesan Dari Langit — Seri 7",
+        img: "assets/pesan-dari-langit/pesan_7.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/a3881279-87e8-484b-928e-679f6c59f705",
+        desc: "Pesan Dari Langit Seri 7 — Video AI Motion storytelling sinematik."
+      }
+    ]
+  },
+  {
+    id: 'video-editing-muzikologi',
+    title: 'Muzikologi',
+    category: 'video',
+    categoryName: 'Video Editing',
+    client: 'Muzikologi',
+    metric: '6 Video Reels & Music Storytelling',
+    thumbnail: 'assets/muzikologi/cover.jpg',
+    shortDesc: 'Folder Video Editing Muzikologi — 6 Video Reels Musik, Pop Culture, Biografi Musisi & Storytelling.',
+    fullDesc: 'Folder koleksi resmi Video Editing untuk seri Muzikologi yang menghadirkan 6 episode video reels storytelling musik dan pop culture membahas perjalanan karya Julian Casablancas, Nirvana, XXXTENTACION, The Verve (Bitter Sweet Symphony), Gorillaz, dan Arctic Monkeys dengan dynamic editing, motion graphics, kinetic captions, dan sound design profesional.',
+    challenge: 'Mengemas kisah sejarah musik, analisis lagu ikonik, dan biografi musisi dunia ke dalam format video vertikal 9:16 yang sinematik, informatif, dan memiliki retensi penonton tinggi.',
+    solution: 'Penyuntingan video ritmis mengikuti tempo musik, tipografi kinetik, transisi visual arsip konser & pop culture, serta tata suara yang jernih dan imersif.',
+    results: [
+      '6 Episode Video Reels Muzikologi Resmi Terintegrasi',
+      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
+      'Format Optimal untuk TikTok, Instagram Reels & YouTube Shorts'
+    ],
+    tools: [
+      'Premiere Pro',
+      'After Effects',
+      'CapCut Pro'
+    ],
+    bunnyVideoId: '232b1d79-dc49-4217-bbdc-f1777a62ace4',
+    bunnyLibraryId: '756896',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
+    items: [
+      {
+        name: 'Muzikologi Ep. 06 — Julian Casablancas',
+        img: 'assets/muzikologi/muzikologi_1.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
+        desc: 'Muzikologi Episode 06 — Kisah musik & perjalanan karya Julian Casablancas.'
+      },
+      {
+        name: 'Muzikologi Ep. 05 — Nirvana',
+        img: 'assets/muzikologi/muzikologi_2.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/e2f9be08-4875-4111-a546-a22b2f36bd87',
+        desc: 'Muzikologi Episode 05 — Dokumenter singkat & sejarah musik Nirvana.'
+      },
+      {
+        name: 'Muzikologi Ep. 04 — XXXTENTACION',
+        img: 'assets/muzikologi/muzikologi_3.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/2dcf09fb-e19b-4172-81c8-ceb38338a138',
+        desc: 'Muzikologi Episode 04 — Kisah perjalanan karier & musik XXXTENTACION.'
+      },
+      {
+        name: 'Muzikologi Ep. 03 — Bitter Sweet',
+        img: 'assets/muzikologi/muzikologi_4.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/81a23cc3-7998-45f1-93c2-59fc9739581a',
+        desc: 'Muzikologi Episode 03 — Cerita di balik mahakarya musik Bitter Sweet.'
+      },
+      {
+        name: 'Muzikologi Ep. 02 — Gorillaz',
+        img: 'assets/muzikologi/muzikologi_5.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/d97beb62-0913-40f3-be30-3348e1a82012',
+        desc: 'Muzikologi Episode 02 — Eksplorasi konsep band virtual & musik Gorillaz.'
+      },
+      {
+        name: 'Muzikologi Ep. 01 — Arctic Monkeys',
+        img: 'assets/muzikologi/muzikologi_6.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/56962dfc-14cd-49e8-b7a9-6b590aad183e',
+        desc: 'Muzikologi Episode 01 — Perjalanan musik & evolusi suara Arctic Monkeys.'
+      }
+    ]
+  },
+  {
     id: "motion-graphics-howell",
     title: "Howell",
     category: "ai-motion",
@@ -3390,6 +3527,28 @@ function initPortfolio() {
   }
 
   const EN_PROJECTS = {
+      "ai-motion-pesan-dari-langit": {
+          "shortDesc": "7 cinematic Generative AI motion storytelling videos for Pesan Dari Langit featuring atmospheric visual depth.",
+          "fullDesc": "Official AI Motion Videos collection for Pesan Dari Langit, presenting 7 cinematic storytelling series crafted with atmospheric lighting, dynamic AI camera motion, cinematic color grading, and immersive sound design.",
+          "challenge": "Designing 7 cohesive AI motion storytelling episodes for Pesan Dari Langit with consistent atmospheric drama, dramatic lighting composition, and emotional narrative weight.",
+          "solution": "Produced high-resolution Generative AI motion sequences paired with rhythmic editorial pacing, atmospheric sound design, cinematic color grading, and smooth HD playback.",
+          "results": [
+              "7 AI Motion storytelling videos delivered across the Pesan Dari Langit series",
+              "Cohesive cinematic mood, lighting, and narrative tone",
+              "Optimized for Instagram Reels, TikTok & YouTube Shorts"
+          ]
+      },
+      "video-editing-muzikologi": {
+          "shortDesc": "6 music storytelling & pop-culture documentary Reels covering Julian Casablancas, Nirvana, XXXTENTACION, The Verve, Gorillaz & Arctic Monkeys.",
+          "fullDesc": "Official Video Editing collection for Muzikologi featuring 6 music & pop-culture storytelling Reels tracing the sonic journeys of Julian Casablancas, Nirvana, XXXTENTACION, The Verve (Bitter Sweet Symphony), Gorillaz, and Arctic Monkeys with dynamic editing, motion graphics, kinetic captions, and bespoke sound design.",
+          "challenge": "Distilling music history, iconic track breakdowns, and artist biographies into cinematic 9:16 vertical Reels with high viewer retention.",
+          "solution": "Crafted tempo-synced editorial cuts, kinetic typography, archival concert & pop-culture transitions, and crisp immersive sound mixing.",
+          "results": [
+              "6 Muzikologi music storytelling Reels delivered",
+              "Cohesive series pacing with kinetic captions and sonic transitions",
+              "Format-ready for TikTok, Instagram Reels & YouTube Shorts"
+          ]
+      },
       "motion-graphics-howell": {
           "shortDesc": "3D & 2D motion graphics collection for PT. Howell Niaga Indonesia cables, adapters, headsets, and tech gear.",
           "fullDesc": "3D and 2D motion graphics production for PT. Howell Niaga Indonesia, visualizing internal cable structures, port features, and hardware specs into high-converting marketplace showcase videos.",
@@ -4024,6 +4183,7 @@ function initPortfolio() {
       .replace(/^Dirgahayu Republik Indonesia.*/i, 'FKDB Independence Day Team Games Recap')
       .replace(/^Forum Komunikasi Doa Bangsa \(FKDB\) bersama.*/i, 'FKDB & Red Cross Blood Drive Coverage')
       .replace(/^FKDB menggelar Rapat Kerja.*/i, 'FKDB 2026 Annual Business Unit Work Meeting')
+      .replace(/\bSeri (\d+)/gi, 'Series $1')
       .replace(/\bTanpa judul\b/i, 'Untitled');
 
     s = s.replace(/\s+#\S+/g, '').replace(/\s*—\s*$/g, '').replace(/\s{2,}/g, ' ').trim();
