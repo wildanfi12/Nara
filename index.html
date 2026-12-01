@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NARA — Visual Creative Agency | AI, Marketing & Branding</title>
-  <meta name="description" content="NARA adalah creative agency yang menggabungkan AI-powered creativity, digital marketing strategis, dan visual branding untuk brand yang bermakna." />
+  <meta name="description" content="NARA is a creative agency blending AI-powered creativity, strategic digital marketing, and visual branding for meaningful brands." />
   <meta name="author" content="NARA Creative" />
   <meta name="keywords" content="NARA Creative, creative agency, AI UGC, digital marketing, visual branding, creative production, content generation, indonesia" />
   <meta name="robots" content="index, follow" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://naracreative.site/" />
   <meta property="og:site_name" content="NARA Creative" />
-  <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="NARA — Visual Creative Agency" />
   <meta property="og:description" content="AI-Powered Creativity, Digital Marketing, and Visual Branding for meaningful brands." />
   <meta property="og:image" content="https://naracreative.site/assets/nara-og-cream.jpg" />
@@ -35,9 +35,9 @@
 
   <script>
     try {
-      window.NARA_LANG = localStorage.getItem('nara_lang') === 'en' ? 'en' : 'id';
+      window.NARA_LANG = localStorage.getItem('nara_lang_v2') === 'id' ? 'id' : 'en';
       document.documentElement.lang = window.NARA_LANG;
-    } catch (e) { window.NARA_LANG = 'id'; }
+    } catch (e) { window.NARA_LANG = 'en'; }
   </script>
   <!-- Enforce HTTPS Automatic Redirect -->
   <script>
@@ -4177,8 +4177,8 @@
       <!-- Center Nav Links -->
       <nav class="nav-center floating-nav" aria-label="Main Navigation">
         <ul class="nav-list floating-nav-list">
-          <li><button class="nav-item-btn floating-nav-link active" data-target="home" aria-current="page" data-i18n="nav.home">Beranda</button></li>
-          <li><button class="nav-item-btn floating-nav-link" data-target="works" data-i18n="nav.portfolio">Portofolio</button></li>
+          <li><button class="nav-item-btn floating-nav-link active" data-target="home" aria-current="page" data-i18n="nav.home">Home</button></li>
+          <li><button class="nav-item-btn floating-nav-link" data-target="works" data-i18n="nav.portfolio">Portfolio</button></li>
           <li><button class="nav-item-btn floating-nav-link" data-target="faq" data-i18n="nav.faq">FAQ</button></li>
         </ul>
       </nav>
@@ -4186,12 +4186,12 @@
       <!-- Right: Action Buttons (Contact Pill + Menu) -->
       <div class="header-right floating-actions">
         <div class="lang-switcher" role="group" aria-label="Pilih Bahasa / Select Language">
-          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
         </div>
 
         <button class="floating-contact-btn btn-open-modal" aria-label="Hubungi NARA Creative">
-          <span data-i18n="nav.contact">Kontak</span>
+          <span data-i18n="nav.contact">Contact</span>
         </button>
 
         <button class="menu-btn floating-menu-btn" id="menu-open-btn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="nav-overlay">
@@ -4220,22 +4220,22 @@
           
           <div class="eyebrow eyebrow-dark reveal-fade-up" style="transition-delay: 200ms;">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="hero.eyebrow">Agensi Kreatif Visual</span>
+            <span data-i18n="hero.eyebrow">Visual Creative Agency</span>
           </div>
 
           <h1 class="hero-title" id="hero-title">
-            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 250ms;" data-i18n="hero.title1">Mengubah Ide Jadi</span></span>
-            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 370ms;" data-i18n="hero.title2">Karya Visual.</span></span>
+            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 250ms;" data-i18n="hero.title1">Turning Ideas Into</span></span>
+            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 370ms;" data-i18n="hero.title2">Visual Stories.</span></span>
           </h1>
 
           <div class="rating-row reveal-fade-up" style="transition-delay: 500ms;">
-            <span class="rating-text" data-i18n="hero.subtitle">Cerita Visual untuk Brand yang Bermakna</span>
+            <span class="rating-text" data-i18n="hero.subtitle">Visual Stories for Meaningful Brands</span>
           </div>
 
           <div class="hero-ctas reveal-fade-up" style="transition-delay: 750ms;">
             <a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="btn-pill pill-dark pill-with-arrow">
               <span class="pill-inner">
-                <span data-i18n="hero.ctaTalk">Diskusi Proyek</span>
+                <span data-i18n="hero.ctaTalk">Let's Talk</span>
                 <span class="pill-badge arrow-right">
                   <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </span>
@@ -4244,7 +4244,7 @@
 
             <a href="https://form.naracreative.site/" target="_blank" rel="noopener" class="btn-pill pill-outline pill-no-arrow" aria-label="Isi Project Brief di form.naracreative.site">
               <span class="pill-inner">
-                <span data-i18n="hero.ctaBrief">Isi Brief Proyek</span>
+                <span data-i18n="hero.ctaBrief">Start a Brief</span>
               </span>
             </a>
           </div>
@@ -4275,12 +4275,12 @@
           <div class="hero-partners-wrap reveal-fade-up" style="transition-delay: 500ms;">
             <span class="hero-partners-label">NARA CREATIVE STUDIO</span>
             <div class="hero-partners-pills">
-              <span class="partner-pill" data-i18n="hero.pill1">Kreativitas Berbasis AI</span>
-              <span class="partner-pill" data-i18n="hero.pill2">Pembuatan Website AI</span>
+              <span class="partner-pill" data-i18n="hero.pill1">AI-Powered Creativity</span>
+              <span class="partner-pill" data-i18n="hero.pill2">AI Web Development</span>
               <span class="partner-pill" data-i18n="hero.pill3">Digital Marketing</span>
               <span class="partner-pill" data-i18n="hero.pill4">Visual Branding</span>
-              <span class="partner-pill" data-i18n="hero.pill5">Website Siap Tayang</span>
-              <span class="partner-pill" data-i18n="hero.pill6">Produksi Kreatif</span>
+              <span class="partner-pill" data-i18n="hero.pill5">Ready-to-Publish Websites</span>
+              <span class="partner-pill" data-i18n="hero.pill6">Creative Production</span>
             </div>
           </div>
 
@@ -4299,27 +4299,25 @@
         <div class="portfolio-header">
           <div class="eyebrow eyebrow-dark eyebrow-badge reveal-fade-up">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="works.eyebrow">Portofolio</span>
+            <span data-i18n="works.eyebrow">Portfolio</span>
           </div>
           <h2 class="portfolio-h2">
-            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="works.title">Karya Pilihan</span></span>
+            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="works.title">Selected Work</span></span>
           </h2>
-          <p style="color:var(--muted); font-size:0.95rem; max-width:32rem; margin-top:0.5rem;" data-i18n="works.subtitle">
-            Jelajahi proyek Video Editing, AI UGC, AI Motion, Desain Grafis, AI Visual Design, Periklanan, YouTube, hingga Website &amp; Landing Page.
-          </p>
+          <p style="color:var(--muted); font-size:0.95rem; max-width:32rem; margin-top:0.5rem;" data-i18n="works.subtitle">Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, AI Visual Design, Advertising, YouTube, and Web &amp; Landing Pages.</p>
         </div>
 
         <!-- Filter Buttons Bar -->
         <div class="portfolio-filter reveal-fade-up">
-          <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Semua Proyek</button>
+          <button class="filter-btn active" data-filter="all" data-i18n="filter.all">All Projects</button>
           <button class="filter-btn" data-filter="video" data-i18n="filter.video">Video Editing</button>
-          <button class="filter-btn" data-filter="ai-ugc" data-i18n="filter.aiUgc">Video AI UGC</button>
-          <button class="filter-btn" data-filter="ai-motion" data-i18n="filter.aiMotion">Video AI Motion</button>
-          <button class="filter-btn" data-filter="design" data-i18n="filter.design">Desain Grafis</button>
-          <button class="filter-btn" data-filter="ai-visual" data-i18n="filter.aiVisual">Desain Visual AI</button>
-          <button class="filter-btn" data-filter="ads" data-i18n="filter.ads">Periklanan</button>
+          <button class="filter-btn" data-filter="ai-ugc" data-i18n="filter.aiUgc">AI UGC Videos</button>
+          <button class="filter-btn" data-filter="ai-motion" data-i18n="filter.aiMotion">AI Motion Videos</button>
+          <button class="filter-btn" data-filter="design" data-i18n="filter.design">Graphic Design</button>
+          <button class="filter-btn" data-filter="ai-visual" data-i18n="filter.aiVisual">AI Visual Design</button>
+          <button class="filter-btn" data-filter="ads" data-i18n="filter.ads">Advertising</button>
           <button class="filter-btn" data-filter="youtube" data-i18n="filter.youtube">YouTube</button>
-          <button class="filter-btn" data-filter="web" data-i18n="filter.web">Website &amp; Landing Page</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filter.web">Website &amp; Landing Pages</button>
         </div>
 
         <!-- Dynamic Grid of Project Cards (rendered via portfolio.js) -->
@@ -4337,11 +4335,11 @@
       <div class="shell">
         <div class="eyebrow eyebrow-dark eyebrow-badge reveal-fade-up">
           <span class="eyebrow-dot"></span>
-          <span data-i18n="services.eyebrow">LAYANAN KAMI</span>
+          <span data-i18n="services.eyebrow">WHAT WE DO</span>
         </div>
 
         <h2 class="services-h2">
-          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="services.title">Kapabilitas Utama Kami</span></span>
+          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="services.title">Our Core Capabilities</span></span>
         </h2>
 
         <ul class="services-list" id="services-accordion">
@@ -4355,8 +4353,8 @@
                 </svg>
               </div>
               <span class="service-index">01</span>
-              <h3 class="service-title" data-i18n="svc1.title">Kreativitas Berbasis AI</h3>
-              <p class="service-desc" data-i18n="svc1.desc">AI UGC, produksi kreatif, dan pembuatan konten visual.</p>
+              <h3 class="service-title" data-i18n="svc1.title">AI-Powered Creativity</h3>
+              <p class="service-desc" data-i18n="svc1.desc">AI UGC, creative production, and content generation.</p>
               <div class="service-badge" aria-hidden="true">
                 <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </div>
@@ -4364,15 +4362,15 @@
             <div class="service-expand-panel" id="service-panel-01" role="region" aria-labelledby="service-header-01">
               <div class="service-expand-inner">
                 <div class="service-expand-content">
-                  <span class="service-expand-label" data-i18n="services.deliver">YANG KAMI KERJAKAN</span>
-                  <p class="service-expand-text" data-i18n="svc1.text">Kami memanfaatkan model AI generatif terkini yang dikurasi oleh tim kreatif berpengalaman untuk memproduksi konten visual berskala tinggi: AI UGC video, aset visual hiper-realistis, animasi dinamis, serta iterasi konten kreatif cepat tanpa mengorbankan kualitas dan estetika brand Anda.</p>
+                  <span class="service-expand-label" data-i18n="services.deliver">WHAT WE DELIVER</span>
+                  <p class="service-expand-text" data-i18n="svc1.text">We combine cutting-edge generative AI models with seasoned creative direction to produce visual content at scale: AI UGC videos, hyper-realistic product visuals, dynamic motion, and rapid creative iterations without compromising brand quality.</p>
                   <div class="service-expand-footer">
                     <div class="service-expand-focus">
-                      <span class="service-focus-label" data-i18n="services.pillars">Pilar Layanan:</span>
-                      <span class="service-focus-items" data-i18n="svc1.items">Video AI UGC · Produksi Kreatif · Visual Generatif · Skalabilitas Konten</span>
+                      <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
+                      <span class="service-focus-items" data-i18n="svc1.items">AI UGC Videos · Creative Production · Generative Visuals · Content Scaling</span>
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ai-ugc">
-                      <span data-i18n="svc1.cta">Eksplorasi Karya AI</span>
+                      <span data-i18n="svc1.cta">Explore AI Works</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
@@ -4391,7 +4389,7 @@
               </div>
               <span class="service-index">02</span>
               <h3 class="service-title" data-i18n="svc2.title">Digital Marketing</h3>
-              <p class="service-desc" data-i18n="svc2.desc">Strategi konten, manajemen media sosial, kampanye, dan performance marketing.</p>
+              <p class="service-desc" data-i18n="svc2.desc">Content strategy, social media management, campaigns, and performance marketing.</p>
               <div class="service-badge" aria-hidden="true">
                 <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </div>
@@ -4399,15 +4397,15 @@
             <div class="service-expand-panel" id="service-panel-02" role="region" aria-labelledby="service-header-02">
               <div class="service-expand-inner">
                 <div class="service-expand-content">
-                  <span class="service-expand-label" data-i18n="services.deliver">YANG KAMI KERJAKAN</span>
-                  <p class="service-expand-text" data-i18n="svc2.text">Eksekusi pemasaran digital end-to-end yang berfokus pada hasil terukur: mulai dari perancangan content strategy, pengelolaan akun media sosial secara organik, peluncuran kampanye iklan terarah (Meta & TikTok Ads), hingga optimasi funnel konversi dan retensi audiens.</p>
+                  <span class="service-expand-label" data-i18n="services.deliver">WHAT WE DELIVER</span>
+                  <p class="service-expand-text" data-i18n="svc2.text">End-to-end digital marketing focused on measurable growth: from content strategy planning and organic social media management to targeted ad campaigns (Meta &amp; TikTok Ads), funnel optimization, and audience retention.</p>
                   <div class="service-expand-footer">
                     <div class="service-expand-focus">
-                      <span class="service-focus-label" data-i18n="services.pillars">Pilar Layanan:</span>
-                      <span class="service-focus-items" data-i18n="svc2.items">Strategi Konten · Manajemen Media Sosial · Kampanye Iklan · Performance Marketing</span>
+                      <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
+                      <span class="service-focus-items" data-i18n="svc2.items">Content Strategy · Social Media Management · Ad Campaigns · Performance Marketing</span>
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ads">
-                      <span data-i18n="svc2.cta">Eksplorasi Kampanye Marketing</span>
+                      <span data-i18n="svc2.cta">Explore Ad Campaigns</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
@@ -4426,7 +4424,7 @@
               </div>
               <span class="service-index">03</span>
               <h3 class="service-title" data-i18n="svc3.title">Visual Branding</h3>
-              <p class="service-desc" data-i18n="svc3.desc">Identitas brand, arahan visual, dan konsistensi komunikasi visual.</p>
+              <p class="service-desc" data-i18n="svc3.desc">Brand identity, visual direction, and consistent visual communication.</p>
               <div class="service-badge" aria-hidden="true">
                 <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </div>
@@ -4434,15 +4432,15 @@
             <div class="service-expand-panel" id="service-panel-03" role="region" aria-labelledby="service-header-03">
               <div class="service-expand-inner">
                 <div class="service-expand-content">
-                  <span class="service-expand-label" data-i18n="services.deliver">YANG KAMI KERJAKAN</span>
-                  <p class="service-expand-text" data-i18n="svc3.text">Membangun fondasi identitas visual yang khas, otentik, dan mudah diingat. Kami merancang sistem brand identity menyeluruh, logo guideline, moodboard, tipografi, panduan warna, serta visual direction terpadu untuk memastikan setiap titik temu brand Anda berbicara dengan nada yang selaras.</p>
+                  <span class="service-expand-label" data-i18n="services.deliver">WHAT WE DELIVER</span>
+                  <p class="service-expand-text" data-i18n="svc3.text">Building distinctive, authentic, and memorable brand foundations. We craft complete brand identity systems, logo guidelines, moodboards, typography, color palettes, and cohesive visual direction across every brand touchpoint.</p>
                   <div class="service-expand-footer">
                     <div class="service-expand-focus">
-                      <span class="service-focus-label" data-i18n="services.pillars">Pilar Layanan:</span>
-                      <span class="service-focus-items" data-i18n="svc3.items">Identitas Brand · Arahan Visual · Sistem Logo · Panduan Brand</span>
+                      <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
+                      <span class="service-focus-items" data-i18n="svc3.items">Brand Identity · Visual Direction · Logo Systems · Brand Guidelines</span>
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="design">
-                      <span data-i18n="svc3.cta">Eksplorasi Karya Branding</span>
+                      <span data-i18n="svc3.cta">Explore Branding Works</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
@@ -4460,8 +4458,8 @@
                 </svg>
               </div>
               <span class="service-index">04</span>
-              <h3 class="service-title" data-i18n="svc4.title">Pengembangan Website AI</h3>
-              <p class="service-desc" data-i18n="svc4.desc">Pembuatan website modern, interaktif, dan responsif dengan tools AI hingga siap publish &amp; live.</p>
+              <h3 class="service-title" data-i18n="svc4.title">AI Website Development</h3>
+              <p class="service-desc" data-i18n="svc4.desc">Modern, interactive, and responsive websites built with AI tools until ready to publish &amp; live.</p>
               <div class="service-badge" aria-hidden="true">
                 <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </div>
@@ -4469,15 +4467,15 @@
             <div class="service-expand-panel" id="service-panel-04" role="region" aria-labelledby="service-header-04">
               <div class="service-expand-inner">
                 <div class="service-expand-content">
-                  <span class="service-expand-label" data-i18n="services.deliver">YANG KAMI KERJAKAN</span>
-                  <p class="service-expand-text" data-i18n="svc4.text">Kami mentransformasi ide, profil bisnis, maupun portofolio Anda menjadi website profesional berkinerja tinggi yang siap tayang di internet. Memanfaatkan integrasi tools AI mutakhir (mulai dari generative code assistants, AI UI/UX wireframing, copywriting persuasif, hingga generasi aset visual otomatis), kami mengelola alur kerja dari nol sampai tuntas: perancangan struktur, styling responsif multi-device (mobile, tablet, desktop), animasi interaktif, hingga setup domain, hosting, dan optimasi SEO siap publish online.</p>
+                  <span class="service-expand-label" data-i18n="services.deliver">WHAT WE DELIVER</span>
+                  <p class="service-expand-text" data-i18n="svc4.text">We transform your ideas, company profile, or portfolio into a high-performing website ready to go live. Leveraging modern AI tooling (code assistants, UI/UX wireframing, persuasive copy, and custom visuals), we handle everything end-to-end: architecture, responsive multi-device styling, interactive motion, custom domain setup, hosting, and SEO.</p>
                   <div class="service-expand-footer">
                     <div class="service-expand-focus">
-                      <span class="service-focus-label" data-i18n="services.pillars">Pilar Layanan:</span>
-                      <span class="service-focus-items" data-i18n="svc4.items">Desain Web AI · Landing Page Konversi Tinggi · UI Responsif Mobile &amp; Desktop · Integrasi Copywriting &amp; Visual · Deployment Siap Tayang</span>
+                      <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
+                      <span class="service-focus-items" data-i18n="svc4.items">AI-Assisted Web Design · High-Converting Landing Pages · Responsive Mobile &amp; Desktop UI · Copywriting &amp; Visual Integration · Ready-to-Publish Deployment</span>
                     </div>
                     <a href="https://wa.me/6285136393585?text=Halo%20NARA%20Creative!%20Saya%20tertarik%20konsultasi%20pembuatan%20website%20dengan%20tools%20AI%20sampai%20siap%20publish." target="_blank" rel="noopener" class="service-explore-link">
-                      <span data-i18n="svc4.cta">Konsultasi Web Project</span>
+                      <span data-i18n="svc4.cta">Consult Web Project</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
@@ -4497,11 +4495,11 @@
           
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="stats.eyebrow">Dalam angka</span>
+            <span data-i18n="stats.eyebrow">By the numbers</span>
           </div>
 
           <h2 class="stats-h2">
-            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="stats.title">Bukti lewat karya, bukan sekadar kata.</span></span>
+            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="stats.title">Proof in the work, not the words.</span></span>
           </h2>
 
           <div class="stats-grid">
@@ -4510,21 +4508,21 @@
               <div class="stat-val-box">
                 <span class="stat-num" data-target="150">0</span><span>+</span>
               </div>
-              <p class="stat-label" data-i18n="stats.l1">Proyek terselesaikan</p>
+              <p class="stat-label" data-i18n="stats.l1">Projects delivered</p>
             </div>
 
             <div class="stat-item reveal-fade-up" style="transition-delay: 90ms;">
               <div class="stat-val-box">
                 <span class="stat-num" data-target="98">0</span><span>%</span>
               </div>
-              <p class="stat-label" data-i18n="stats.l2">Retensi klien</p>
+              <p class="stat-label" data-i18n="stats.l2">Client retention</p>
             </div>
 
             <div class="stat-item reveal-fade-up" style="transition-delay: 180ms;">
               <div class="stat-val-box">
                 <span class="stat-num" data-target="30">0</span><span>+</span>
               </div>
-              <p class="stat-label" data-i18n="stats.l3">Brand yang ditangani</p>
+              <p class="stat-label" data-i18n="stats.l3">Brands handled</p>
             </div>
 
           </div>
@@ -4539,10 +4537,10 @@
         <div class="tools-header reveal-fade-up">
           <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="tools.eyebrow">Tools &amp; Teknologi</span>
+            <span data-i18n="tools.eyebrow">Tools &amp; Stack</span>
           </div>
-          <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="tools.title">Software &amp; AI Generatif</h2>
-          <p style="color:var(--muted); font-size:0.9rem; margin-top:0.4rem;" data-i18n="tools.subtitle">Didukung aplikasi kreatif standar industri dan model AI terkini.</p>
+          <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="tools.title">Software &amp; Generative AI Stack</h2>
+          <p style="color:var(--muted); font-size:0.9rem; margin-top:0.4rem;" data-i18n="tools.subtitle">Powered by industry-standard creative applications &amp; state-of-the-art AI models.</p>
         </div>
 
         <div class="tech-stack-grid reveal-fade-up">
@@ -4813,10 +4811,10 @@
         <div class="portfolio-header">
           <div class="eyebrow eyebrow-dark eyebrow-badge reveal-fade-up">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="testi.eyebrow">Ulasan Klien</span>
+            <span data-i18n="testi.eyebrow">Client Feedback</span>
           </div>
           <h2 class="portfolio-h2">
-            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="testi.title">Kata Mereka</span></span>
+            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="testi.title">What Clients Say</span></span>
           </h2>
         </div>
 
@@ -4831,13 +4829,13 @@
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
               </div>
-              <p class="testimonial-quote">"Makasih yaa. Kualitas gambarnya juara, bersih dan tajam banget keliatan HD-nya. Beneran sesuai ekspektasi bahkan lebih bagus dari aslinya. Sukses terus ya bg!"</p>
+              <p class="testimonial-quote" data-i18n="testi.q1">"Thank you! The image quality is top-notch, super clean and sharp HD. Truly exceeded expectations—even better than the original. Wishing you continued success!"</p>
             </div>
             <div class="client-info">
               <img src="assets/testimonials/dzul.jpg" alt="Dzul Avatar" class="client-avatar" loading="lazy">
               <div>
                 <div class="client-name">Dzul</div>
-                <div class="client-role" data-i18n="testi.r1">Spesialis E-Commerce</div>
+                <div class="client-role" data-i18n="testi.r1">E-Commerce Specialist</div>
               </div>
             </div>
           </div>
@@ -4852,13 +4850,13 @@
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
               </div>
-              <p class="testimonial-quote">"Hallo bang, aku masih ksih testi nihh. Btw aku suka bgt sama kualitasnya super HD bgt bener-bener sesuai ekspektasi akuu gambarnya bener-bener detail jadi keliatan kaya bukan editan asli keren bgtt!"</p>
+              <p class="testimonial-quote" data-i18n="testi.q2">"Hi! Just wanted to leave another testimonial. I really love the super-HD quality—it truly matched my expectations. The details look so natural it doesn't even feel edited. Awesome work!"</p>
             </div>
             <div class="client-info">
               <img src="assets/testimonials/indah.png" alt="Indah Avatar" class="client-avatar" loading="lazy">
               <div>
                 <div class="client-name">Indah</div>
-                <div class="client-role" data-i18n="testi.r2">Pemilik, Yuntea</div>
+                <div class="client-role" data-i18n="testi.r2">Owner, Yuntea</div>
               </div>
             </div>
           </div>
@@ -4873,13 +4871,13 @@
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
                 <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
               </div>
-              <p class="testimonial-quote">"Keren!! Gambar produknya kelihatan jelas tajam dan ga pecah... komunikasinya juga sangat responsif dan memuaskan. Sukses selalu!"</p>
+              <p class="testimonial-quote" data-i18n="testi.q3">"Awesome!! The product visuals look super crisp and sharp with zero blur... communication was also very responsive and satisfying. Wishing you continued success!"</p>
             </div>
             <div class="client-info">
               <img src="assets/testimonials/tika.jpg" alt="Tika Rosmayanti Avatar" class="client-avatar" loading="lazy">
               <div>
                 <div class="client-name">Tika Rosmayanti</div>
-                <div class="client-role" data-i18n="testi.r3">Pemilik UMKM</div>
+                <div class="client-role" data-i18n="testi.r3">SME Business Owner</div>
               </div>
             </div>
           </div>
@@ -4890,9 +4888,7 @@
     <!-- CLIENT LOGOS RUNNING MARQUEE -->
     <section class="marquee-section" aria-label="Trusted client logos">
       <div class="shell" style="margin-bottom: 1.25rem; text-align: center;">
-        <span class="marquee-eyebrow" data-i18n="marquee.eyebrow" style="font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: #635e54;">
-          Dipercaya oleh Brand &amp; Partner Inovatif
-        </span>
+        <span class="marquee-eyebrow" data-i18n="marquee.eyebrow" style="font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: #635e54;">Trusted by Innovative Brands &amp; Partners</span>
       </div>
       <div class="marquee-track-wrap">
         <div class="marquee-track">
@@ -4927,59 +4923,49 @@
         <div class="tools-header reveal-fade-up">
           <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="faq.eyebrow">Tanya Jawab</span>
+            <span data-i18n="faq.eyebrow">Questions</span>
           </div>
-          <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="faq.title">Pertanyaan yang Sering Diajukan</h2>
+          <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="faq.title">Frequently Asked Questions</h2>
         </div>
 
         <div class="faq-accordion reveal-fade-up">
           <div class="faq-item">
             <button class="faq-question">
-              <span data-i18n="faq.q1">Bisakah NARA Creative membuat website menggunakan tools AI sampai siap publish?</span>
+              <span data-i18n="faq.q1">Can NARA Creative build and publish an entire website using AI tools?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq.a1">
-              Sangat bisa! Kami melayani pembuatan website modern dari nol menggunakan akselerasi tools AI terkini—mulai dari arsitektur kode, copy konten persuasif, visual asset kustom, hingga desain responsif (desktop &amp; mobile). Kami mendampingi Anda hingga tahap setup domain, hosting, dan deployment sehingga website langsung online dan 100% siap publish ke publik.
-            </div>
+            <div class="faq-answer" data-i18n="faq.a1">Yes! We build modern websites from scratch powered by the latest AI workflow—covering code architecture, persuasive copywriting, custom visual assets, and responsive design for both desktop and mobile, all the way through custom domain, hosting, and live deployment.</div>
           </div>
           <div class="faq-item active">
             <button class="faq-question">
-              <span data-i18n="faq.q2">Berapa lama waktu pengerjaan biasanya?</span>
+              <span data-i18n="faq.q2">What is your typical turnaround time?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq.a2">
-              Untuk Reels, TikTok, dan iklan media sosial berdurasi pendek, waktu pengerjaan umumnya 24–48 jam. Paket video komersial dan motion graphics berskala lebih besar memakan waktu 5–10 hari kerja tergantung kompleksitas.
-            </div>
+            <div class="faq-answer" data-i18n="faq.a2">For short-form Reels, TikToks, and social ads, turnaround is typically 24-48 hours. Larger commercial edits and motion graphics packages take 5-10 business days depending on scope.</div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question">
-              <span data-i18n="faq.q3">Apakah menerima proyek secara remote?</span>
+              <span data-i18n="faq.q3">Do you accept remote projects?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq.a3">
-              Ya! Kami bekerja sama dengan klien dan perusahaan di seluruh Indonesia maupun internasional. Komunikasi berjalan lancar melalui WhatsApp (+62 851-3639-3585), Email, atau Google Meet.
-            </div>
+            <div class="faq-answer" data-i18n="faq.a3">Yes! We work with clients and companies across Indonesia and globally. We communicate smoothly via WhatsApp (+62 851-3639-3585), Email, or Google Meet.</div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question">
-              <span data-i18n="faq.q4">Berapa kali revisi yang termasuk dalam paket?</span>
+              <span data-i18n="faq.q4">How many revisions are included?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq.a4">
-              Semua paket mencakup hingga 2 putaran revisi penuh untuk memastikan kepuasan Anda. Masukan dapat disampaikan dengan mudah secara bertahap.
-            </div>
+            <div class="faq-answer" data-i18n="faq.a4">All packages include 2 rounds of full revisions to ensure your complete satisfaction. Feedback is easily marked up step by step.</div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question">
-              <span data-i18n="faq.q5">Bisakah membuat aset visual AI kustom khusus brand?</span>
+              <span data-i18n="faq.q5">Can you create custom AI visual assets?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq.a5">
-              Dirancang menggunakan ChatGPT, Gemini, Google Flow Labs, Kling AI, Leonardo AI, dan ElevenLabs untuk menghasilkan gambar, voiceover, serta rangkaian video unik yang disesuaikan khusus dengan identitas brand Anda.
-            </div>
+            <div class="faq-answer" data-i18n="faq.a5">Engineered with ChatGPT, Gemini, Google Flow Labs, Kling AI, Leonardo AI, and ElevenLabs to generate unique images, voiceovers, and video sequences tailored specifically to your brand.</div>
           </div>
         </div>
       </div>
@@ -4996,8 +4982,8 @@
       <!-- CTA Row -->
       <div class="footer-cta-row">
         <h2 class="footer-cta-h2">
-          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="footer.cta1">Punya ide proyek?</span></span>
-          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="footer.cta2">Mari wujudkan bersama.</span></span>
+          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="footer.cta1">Have a project in mind?</span></span>
+          <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="footer.cta2">Let's get to work.</span></span>
         </h2>
 
         <a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="btn-pill pill-light pill-with-arrow">
@@ -5018,34 +5004,34 @@
           <button class="brand-btn" data-target="home" style="color:#fff; padding:0; background:none; border:none; cursor:pointer;">
             <img src="assets/nara-logo-dark.png" alt="NARA Creative" style="height:40px; width:auto; display:block;">
           </button>
-          <p class="footer-tagline" data-i18n="footer.tagline">Agensi Kreatif &amp; Studio Produksi yang menghadirkan AI-Powered Creativity, Digital Marketing, dan Visual Branding.</p>
+          <p class="footer-tagline" data-i18n="footer.tagline">Creative Agency &amp; Production Studio delivering AI-Powered Creativity, Digital Marketing, and Visual Branding.</p>
         </div>
 
         <!-- Navigation Links -->
         <div class="footer-nav-col">
-          <p class="footer-col-title" data-i18n="footer.colNav">Navigasi</p>
+          <p class="footer-col-title" data-i18n="footer.colNav">Navigation</p>
           <ul class="footer-col-links">
-            <li><a href="#home" class="animated-link"><span data-i18n="nav.home">Beranda</span></a></li>
-            <li><a href="#works" class="animated-link"><span data-i18n="nav.portfolio">Portofolio</span></a></li>
+            <li><a href="#home" class="animated-link"><span data-i18n="nav.home">Home</span></a></li>
+            <li><a href="#works" class="animated-link"><span data-i18n="nav.portfolio">Portfolio</span></a></li>
             <li><a href="#faq" class="animated-link"><span data-i18n="nav.faq">FAQ</span></a></li>
-            <li><a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="animated-link"><span data-i18n="nav.contact">Kontak</span></a></li>
+            <li><a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="animated-link"><span data-i18n="nav.contact">Contact</span></a></li>
           </ul>
         </div>
 
         <!-- Services Links -->
         <div class="footer-services-col">
-          <p class="footer-col-title" data-i18n="footer.colSvc">Layanan</p>
+          <p class="footer-col-title" data-i18n="footer.colSvc">Services</p>
           <ul class="footer-col-links">
-            <li><a href="#services" class="animated-link"><span data-i18n="svc1.title">Kreativitas Berbasis AI</span></a></li>
+            <li><a href="#services" class="animated-link"><span data-i18n="svc1.title">AI-Powered Creativity</span></a></li>
             <li><a href="#services" class="animated-link"><span data-i18n="svc2.title">Digital Marketing</span></a></li>
             <li><a href="#services" class="animated-link"><span data-i18n="svc3.title">Visual Branding</span></a></li>
-            <li><a href="#services" class="animated-link"><span data-i18n="footer.svc4">Pengembangan Website AI (Siap Tayang)</span></a></li>
+            <li><a href="#services" class="animated-link"><span data-i18n="footer.svc4">AI Web Development (Ready-to-Publish)</span></a></li>
           </ul>
         </div>
 
         <!-- Social Links -->
         <div class="footer-social-col">
-          <p class="footer-col-title" data-i18n="footer.colSoc">Sosial Media</p>
+          <p class="footer-col-title" data-i18n="footer.colSoc">Social</p>
           <ul class="footer-col-links footer-social-links">
             <li><a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="animated-link"><span>WhatsApp</span></a></li>
             <li><a href="https://instagram.com/wildanfii/" target="_blank" rel="noopener" class="animated-link"><span>Instagram</span></a></li>
@@ -5065,19 +5051,19 @@
        ========================================================================== -->
   <div id="nav-overlay" role="dialog" aria-modal="true" aria-label="Navigation Menu" data-lenis-prevent>
     <div class="shell nav-overlay-top">
-      <button type="button" class="brand-btn overlay-brand-btn" data-target="home" aria-label="Kembali ke Home" style="color:#fff; background:none; border:0; padding:0; cursor:pointer;">
+      <button type="button" class="brand-btn overlay-brand-btn" data-target="home" data-i18n-aria="nav.backHome" aria-label="Back to Home" style="color:#fff; background:none; border:0; padding:0; cursor:pointer;">
         <img src="assets/nara-logo-dark.png" alt="NARA Creative" style="height:36px; width:auto; display:block;">
       </button>
 
       <div class="nav-overlay-actions">
         <div class="lang-switcher lang-switcher-dark" role="group" aria-label="Pilih Bahasa / Select Language">
-          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
         </div>
 
-        <button class="overlay-close-btn" id="menu-close-btn" aria-label="Tutup Menu Navigasi">
+        <button class="overlay-close-btn" id="menu-close-btn" data-i18n-aria="nav.closeAria" aria-label="Close Navigation Menu">
           <svg class="icon icon-stroke" viewBox="0 0 24 24" style="font-size:0.875rem;"><path d="M4 4l16 16M20 4 4 20"/></svg>
-          <span data-i18n="nav.close">Tutup</span>
+          <span data-i18n="nav.close">Close</span>
         </button>
       </div>
     </div>
@@ -5088,29 +5074,29 @@
         <li>
           <button class="overlay-nav-btn" data-target="home" style="transition-delay: 50ms;">
             <span class="overlay-idx">01</span>
-            <span class="overlay-label" data-i18n="nav.home">Beranda</span>
-            <span class="overlay-sublabel" data-i18n="nav.sub.home">Pengalaman Visual</span>
+            <span class="overlay-label" data-i18n="nav.home">Home</span>
+            <span class="overlay-sublabel" data-i18n="nav.sub.home">Visual Experiences</span>
           </button>
         </li>
         <li>
           <button class="overlay-nav-btn" data-target="works" style="transition-delay: 100ms;">
             <span class="overlay-idx">02</span>
-            <span class="overlay-label" data-i18n="nav.portfolio">Portofolio</span>
-            <span class="overlay-sublabel" data-i18n="nav.sub.works">Video, Desain &amp; Karya AI</span>
+            <span class="overlay-label" data-i18n="nav.portfolio">Portfolio</span>
+            <span class="overlay-sublabel" data-i18n="nav.sub.works">Video, Design &amp; AI Works</span>
           </button>
         </li>
         <li>
           <button class="overlay-nav-btn" data-target="faq" style="transition-delay: 150ms;">
             <span class="overlay-idx">03</span>
             <span class="overlay-label" data-i18n="nav.faq">FAQ</span>
-            <span class="overlay-sublabel" data-i18n="nav.sub.faq">Tanya &amp; Jawab</span>
+            <span class="overlay-sublabel" data-i18n="nav.sub.faq">Questions &amp; Answers</span>
           </button>
         </li>
         <li>
           <button class="overlay-nav-btn btn-open-modal" style="transition-delay: 200ms;">
             <span class="overlay-idx">04</span>
-            <span class="overlay-label" data-i18n="nav.contact">Kontak</span>
-            <span class="overlay-sublabel" data-i18n="nav.sub.contact">WhatsApp &amp; Konsultasi</span>
+            <span class="overlay-label" data-i18n="nav.contact">Contact</span>
+            <span class="overlay-sublabel" data-i18n="nav.sub.contact">WhatsApp &amp; Inquiries</span>
           </button>
         </li>
       </ul>
@@ -5122,16 +5108,14 @@
           <div>
             <div class="overlay-badge-dot-wrap">
               <span class="overlay-pulse-dot"></span>
-              <span style="font-size:0.72rem; color:#34d399; font-weight:500;" data-i18n="nav.available">Tersedia untuk Proyek</span>
+              <span style="font-size:0.72rem; color:#34d399; font-weight:500;" data-i18n="nav.available">Available for Projects</span>
             </div>
             <h3 class="overlay-profile-name">NARA Creative</h3>
-            <p class="overlay-profile-role" data-i18n="nav.role">Agensi Kreatif &amp; Studio Produksi</p>
+            <p class="overlay-profile-role" data-i18n="nav.role">Creative Agency &amp; Production Studio</p>
           </div>
         </div>
 
-        <p class="overlay-profile-bio" data-i18n="nav.bio">
-          Agensi kreatif yang menghadirkan Kreativitas Berbasis AI, Digital Marketing, Visual Branding, serta Pengembangan Website AI siap tayang untuk brand visioner.
-        </p>
+        <p class="overlay-profile-bio" data-i18n="nav.bio">Creative Agency delivering AI-Powered Creativity, Digital Marketing, Visual Branding, and Ready-to-Publish AI Web Development for forward-thinking brands.</p>
 
         <div class="overlay-contacts-list">
           <div class="overlay-contact-item">
@@ -5143,11 +5127,11 @@
             <a href="mailto:wildanfi1212@gmail.com" style="color:#fff;">wildanfi1212@gmail.com</a>
           </div>
           <div class="overlay-contact-item">
-            <span class="overlay-contact-label" data-i18n="nav.locationLabel">Lokasi</span>
-            <span data-i18n="nav.locationVal">Indonesia • Remote Seluruh Dunia</span>
+            <span class="overlay-contact-label" data-i18n="nav.locationLabel">Location</span>
+            <span data-i18n="nav.locationVal">Indonesia • Remote Worldwide</span>
           </div>
           <div class="overlay-contact-item">
-            <span class="overlay-contact-label" data-i18n="nav.socialsLabel">Sosial Media</span>
+            <span class="overlay-contact-label" data-i18n="nav.socialsLabel">Socials</span>
             <div style="display:flex; gap:0.75rem;">
               <a href="https://instagram.com/wildanfii/" target="_blank" rel="noopener" style="color:var(--accent-from);">Instagram ↗</a>
             </div>
@@ -5155,15 +5139,15 @@
         </div>
 
         <a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="overlay-wa-btn">
-          <span data-i18n="nav.waCta">Chat WhatsApp Langsung</span>
+          <span data-i18n="nav.waCta">Chat WhatsApp Directly</span>
           <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:1.1em; height:1.1em;"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
       </div>
     </div>
 
     <div class="shell nav-overlay-bottom">
-      <span><span data-i18n="nav.localTime">Waktu lokal</span> — <span id="overlay-live-time">9:41am</span> • <span data-i18n="nav.remote">Remote Seluruh Dunia</span></span>
-      <a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="overlay-start-link" data-i18n="nav.waCtaArrow">Chat WhatsApp Langsung →</a>
+      <span><span data-i18n="nav.localTime">Local time</span> — <span id="overlay-live-time">9:41am</span> • <span data-i18n="nav.remote">Remote Worldwide</span></span>
+      <a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="overlay-start-link" data-i18n="nav.waCtaArrow">Chat WhatsApp Directly →</a>
     </div>
   </div>
 
@@ -5182,32 +5166,32 @@
         <div class="modal-header">
           <div class="eyebrow eyebrow-dark">
             <span class="eyebrow-dot" style="background:var(--accent);"></span>
-            <span data-i18n="modal.eyebrow">Mulai proyek</span>
+            <span data-i18n="modal.eyebrow">Start a project</span>
           </div>
-          <h2 class="modal-h2" data-i18n="modal.title">Ceritakan proyek yang ingin Anda buat.</h2>
+          <h2 class="modal-h2" data-i18n="modal.title">Tell us what you're building.</h2>
         </div>
 
         <form class="modal-form" id="project-request-form">
           <div class="modal-field">
-            <label for="req-name" data-i18n="modal.name">Nama</label>
-            <input type="text" id="req-name" class="modal-control" placeholder="Nama Anda" data-i18n-placeholder="modal.namePh" required />
+            <label for="req-name" data-i18n="modal.name">Name</label>
+            <input type="text" id="req-name" class="modal-control" placeholder="Your name" data-i18n-placeholder="modal.namePh" required />
           </div>
 
           <div class="modal-field">
             <label for="req-email" data-i18n="modal.email">Email</label>
-            <input type="email" id="req-email" class="modal-control" placeholder="anda@perusahaan.com" data-i18n-placeholder="modal.emailPh" required />
+            <input type="email" id="req-email" class="modal-control" placeholder="you@company.com" data-i18n-placeholder="modal.emailPh" required />
           </div>
 
           <div class="modal-field">
-            <label for="req-project" data-i18n="modal.project">Detail Proyek</label>
-            <textarea id="req-project" class="modal-control" rows="4" style="resize:none;" placeholder="Ceritakan singkat tentang proyek, target waktu, dan anggaran Anda." data-i18n-placeholder="modal.projectPh" required></textarea>
+            <label for="req-project" data-i18n="modal.project">Project</label>
+            <textarea id="req-project" class="modal-control" rows="4" style="resize:none;" placeholder="A few words about your project, timeline, and budget." data-i18n-placeholder="modal.projectPh" required></textarea>
           </div>
 
           <div class="modal-footer">
-            <span class="modal-reply-note" data-i18n="modal.note">Langsung diarahkan ke chat WhatsApp.</span>
+            <span class="modal-reply-note" data-i18n="modal.note">Redirects to instant WhatsApp chat.</span>
             <button type="submit" class="btn-pill pill-dark pill-with-arrow" id="modal-submit-btn">
               <span class="pill-inner">
-                <span id="submit-btn-text" data-i18n="modal.submit">Kirim permintaan</span>
+                <span id="submit-btn-text" data-i18n="modal.submit">Send request</span>
                 <span class="pill-badge arrow-up-right">
                   <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
                 </span>
@@ -5222,13 +5206,11 @@
         <div class="modal-success-badge">
           <svg class="icon" viewBox="0 0 48 48"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z" fill="currentColor"/></svg>
         </div>
-        <h2 class="modal-h2" data-i18n="modal.successTitle">Permintaan diterima</h2>
-        <p data-i18n="modal.successDesc" style="max-width:32ch; font-size:0.875rem; color:rgba(17,17,17,0.6); line-height:1.4;">
-          Membuka chat WhatsApp dengan NARA Creative...
-        </p>
+        <h2 class="modal-h2" data-i18n="modal.successTitle">Request received</h2>
+        <p data-i18n="modal.successDesc" style="max-width:32ch; font-size:0.875rem; color:rgba(17,17,17,0.6); line-height:1.4;">Opening WhatsApp chat with NARA Creative...</p>
         <button class="btn-pill pill-dark pill-no-arrow" id="modal-done-btn" style="margin-top:0.5rem;">
           <span class="pill-inner">
-            <span data-i18n="modal.close">Tutup</span>
+            <span data-i18n="modal.close">Close</span>
           </span>
         </button>
       </div>
@@ -5254,30 +5236,30 @@
   <div class="zoom-modal-backdrop" id="image-zoom-modal" role="dialog" aria-modal="true" data-lenis-prevent>
     <div class="zoom-toolbar">
       <div class="zoom-info">
-        <span class="zoom-title" id="zoom-image-title">Preview Foto</span>
+        <span class="zoom-title" id="zoom-image-title" data-i18n="zoom.title">Photo Preview</span>
         <span class="zoom-counter" id="zoom-image-counter">1 / 1</span>
       </div>
       <div class="zoom-controls">
-        <button class="zoom-btn" id="zoom-out-btn" title="Perkecil" aria-label="Perkecil gambar">−</button>
-        <button class="zoom-btn" id="zoom-reset-btn" title="Atur ulang zoom" aria-label="Atur ulang zoom">100%</button>
-        <button class="zoom-btn" id="zoom-in-btn" title="Perbesar" aria-label="Perbesar gambar">+</button>
-        <button class="zoom-btn" id="zoom-open-btn" title="Buka gambar asli" aria-label="Buka gambar asli di tab baru">↗</button>
-        <button class="zoom-btn zoom-close-btn" id="zoom-close-btn" title="Tutup" aria-label="Tutup pratinjau">✕</button>
+        <button class="zoom-btn" id="zoom-out-btn" data-i18n-title="zoom.out" data-i18n-aria="zoom.outAria" title="Zoom out" aria-label="Zoom out image">−</button>
+        <button class="zoom-btn" id="zoom-reset-btn" data-i18n-title="zoom.reset" data-i18n-aria="zoom.reset" title="Reset zoom" aria-label="Reset zoom">100%</button>
+        <button class="zoom-btn" id="zoom-in-btn" data-i18n-title="zoom.in" data-i18n-aria="zoom.inAria" title="Zoom in" aria-label="Zoom in image">+</button>
+        <button class="zoom-btn" id="zoom-open-btn" data-i18n-title="zoom.open" data-i18n-aria="zoom.openAria" title="Open original image" aria-label="Open original image in new tab">↗</button>
+        <button class="zoom-btn zoom-close-btn" id="zoom-close-btn" data-i18n-title="zoom.close" data-i18n-aria="zoom.closeAria" title="Close" aria-label="Close preview">✕</button>
       </div>
     </div>
     
-    <button class="zoom-nav-btn zoom-prev-btn" id="zoom-prev-btn" title="Karya sebelumnya" aria-label="Karya sebelumnya">‹</button>
-    <button class="zoom-nav-btn zoom-next-btn" id="zoom-next-btn" title="Karya berikutnya" aria-label="Karya berikutnya">›</button>
+    <button class="zoom-nav-btn zoom-prev-btn" id="zoom-prev-btn" data-i18n-title="zoom.prev" data-i18n-aria="zoom.prev" title="Previous artwork" aria-label="Previous artwork">‹</button>
+    <button class="zoom-nav-btn zoom-next-btn" id="zoom-next-btn" data-i18n-title="zoom.next" data-i18n-aria="zoom.next" title="Next artwork" aria-label="Next artwork">›</button>
 
     <div class="zoom-viewport" id="zoom-viewport">
       <img src="" alt="Zoomed Image" id="zoom-target-image" class="zoom-img">
     </div>
     
-    <div class="zoom-hint" data-i18n="zoom.hint">Klik atau cubit untuk memperbesar · Gunakan tombol panah untuk berpindah karya</div>
+    <div class="zoom-hint" data-i18n="zoom.hint">Click or pinch to zoom · Use arrow keys to switch artwork</div>
   </div>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=4.0"></script>
+  <script src="js/portfolio.js?v=5.0"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js"></script>
@@ -6270,7 +6252,24 @@
       'modal.successTitle': 'Permintaan diterima',
       'modal.successDesc': 'Membuka chat WhatsApp dengan NARA Creative...',
       'modal.close': 'Tutup',
-      'zoom.hint': 'Klik atau cubit untuk memperbesar · Gunakan tombol panah untuk berpindah karya'
+      'zoom.hint': 'Klik atau cubit untuk memperbesar · Gunakan tombol panah untuk berpindah karya',
+      'zoom.title': 'Preview Foto',
+      'zoom.out': 'Perkecil',
+      'zoom.outAria': 'Perkecil gambar',
+      'zoom.reset': 'Atur ulang zoom',
+      'zoom.in': 'Perbesar',
+      'zoom.inAria': 'Perbesar gambar',
+      'zoom.open': 'Buka gambar asli',
+      'zoom.openAria': 'Buka gambar asli di tab baru',
+      'zoom.close': 'Tutup',
+      'zoom.closeAria': 'Tutup pratinjau',
+      'zoom.prev': 'Karya sebelumnya',
+      'zoom.next': 'Karya berikutnya',
+      'nav.backHome': 'Kembali ke Home',
+      'nav.closeAria': 'Tutup Menu Navigasi',
+      'testi.q1': '"Makasih yaa. Kualitas gambarnya juara, bersih dan tajam banget keliatan HD-nya. Beneran sesuai ekspektasi bahkan lebih bagus dari aslinya. Sukses terus ya bg!"',
+      'testi.q2': '"Hallo bang, aku masih ksih testi nihh. Btw aku suka bgt sama kualitasnya super HD bgt bener-bener sesuai ekspektasi akuu gambarnya bener-bener detail jadi keliatan kaya bukan editan asli keren bgtt!"',
+      'testi.q3': '"Keren!! Gambar produknya kelihatan jelas tajam dan ga pecah... komunikasinya juga sangat responsif dan memuaskan. Sukses selalu!"'
     },
     en: {
       'nav.home': 'Home',
@@ -6399,16 +6398,35 @@
       'modal.successTitle': 'Request received',
       'modal.successDesc': 'Opening WhatsApp chat with NARA Creative...',
       'modal.close': 'Close',
-      'zoom.hint': 'Click or pinch to zoom · Use arrow keys to switch artwork'
+      'zoom.hint': 'Click or pinch to zoom · Use arrow keys to switch artwork',
+      'zoom.title': 'Photo Preview',
+      'zoom.out': 'Zoom out',
+      'zoom.outAria': 'Zoom out image',
+      'zoom.reset': 'Reset zoom',
+      'zoom.in': 'Zoom in',
+      'zoom.inAria': 'Zoom in image',
+      'zoom.open': 'Open original image',
+      'zoom.openAria': 'Open original image in new tab',
+      'zoom.close': 'Close',
+      'zoom.closeAria': 'Close preview',
+      'zoom.prev': 'Previous artwork',
+      'zoom.next': 'Next artwork',
+      'nav.backHome': 'Back to Home',
+      'nav.closeAria': 'Close Navigation Menu',
+      'testi.q1': '"Thank you! The image quality is top-notch, super clean and sharp HD. Truly exceeded expectations—even better than the original. Wishing you continued success!"',
+      'testi.q2': '"Hi! Just wanted to leave another testimonial. I really love the super-HD quality—it truly matched my expectations. The details look so natural it doesn\'t even feel edited. Awesome work!"',
+      'testi.q3': '"Awesome!! The product visuals look super crisp and sharp with zero blur... communication was also very responsive and satisfying. Wishing you continued success!"'
     }
   };
 
-  function applyLanguage(lang) {
-    const normalized = (lang === 'en') ? 'en' : 'id';
+  function applyLanguage(lang, persist = false) {
+    const normalized = (lang === 'id') ? 'id' : 'en';
     const dict = I18N_DICT[normalized];
     window.NARA_LANG = normalized;
     document.documentElement.lang = normalized;
-    try { localStorage.setItem('nara_lang', normalized); } catch (e) {}
+    if (persist) {
+      try { localStorage.setItem('nara_lang_v2', normalized); } catch (e) {}
+    }
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
       const isCurrent = btn.getAttribute('data-lang') === normalized;
@@ -6426,21 +6444,31 @@
       if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
     });
 
+    document.querySelectorAll('[data-i18n-title]').forEach(el => {
+      const key = el.getAttribute('data-i18n-title');
+      if (dict[key] !== undefined) el.setAttribute('title', dict[key]);
+    });
+
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+      const key = el.getAttribute('data-i18n-aria');
+      if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
+    });
+
     if (typeof window.refreshPortfolioLanguage === 'function') {
       window.refreshPortfolioLanguage();
     }
   }
 
-  window.setNaraLang = applyLanguage;
+  window.setNaraLang = (lang) => applyLanguage(lang, true);
 
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      applyLanguage(btn.getAttribute('data-lang'));
+      applyLanguage(btn.getAttribute('data-lang'), true);
     });
   });
 
-  applyLanguage(window.NARA_LANG || 'id');
+  applyLanguage(window.NARA_LANG || 'en', false);
 })();
 </script>
 

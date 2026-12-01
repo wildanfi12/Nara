@@ -3357,7 +3357,7 @@ function initPortfolio() {
   let modalVideoObserver = null;
 
   function getLang() {
-    return (window.NARA_LANG === 'en') ? 'en' : 'id';
+    return (window.NARA_LANG === 'id') ? 'id' : 'en';
   }
 
   function pt(idStr, enStr) {
@@ -3387,6 +3387,648 @@ function initPortfolio() {
       web: 'Website & Landing Pages'
     };
     return (getLang() === 'en' ? mapEn[key] : mapId[key]) || fallback;
+  }
+
+  const EN_PROJECTS = {
+      "motion-graphics-howell": {
+          "shortDesc": "3D & 2D motion graphics collection for PT. Howell Niaga Indonesia cables, adapters, headsets, and tech gear.",
+          "fullDesc": "3D and 2D motion graphics production for PT. Howell Niaga Indonesia, visualizing internal cable structures, port features, and hardware specs into high-converting marketplace showcase videos.",
+          "challenge": "Communicating technical product specs and internal cable engineering visually for general shoppers.",
+          "solution": "Built 2D/3D explainer motion graphics showcasing internal copper cores, connector durability, and clear product feature callouts.",
+          "results": [
+              "26 motion graphics videos delivered across product lines",
+              "Elevated brand trust on Shopee, Tokopedia, and TikTok Shop",
+              "Higher marketplace listing view duration"
+          ]
+      },
+      "graphic-design-fkdb": {
+          "shortDesc": "52 official graphic design assets for FKDB, spanning institutional banners, flyers, event posters, and digital publications.",
+          "fullDesc": "End-to-end official graphic design for Forum Komunikasi Doa Bangsa (FKDB), covering national commemoration banners, institutional event flyers, social media performance reports, training certificates, and product packaging.",
+          "challenge": "Maintaining consistent institutional visual standards across dozens of social, CSR, and business unit publication formats.",
+          "solution": "Established a unified typographic hierarchy, institutional color palette, and responsive multi-format layout templates.",
+          "results": [
+              "52 publication assets across national events and programs",
+              "Cohesive visual identity across social media and print",
+              "Consistent corporate communication standards across FKDB units"
+          ]
+      },
+      "video-editing-howell-video-product": {
+          "shortDesc": "14 product showcase videos featuring kinetic pacing and clean color grading for PT. Howell Niaga Indonesia.",
+          "fullDesc": "Production of 14 high-converting marketplace product videos highlighting design details, durability, and real-world functionality for PT. Howell Niaga Indonesia's tech accessory lineup.",
+          "challenge": "Turning static product footage into dynamic visual stories tailored for fast-scrolling marketplace shoppers.",
+          "solution": "Combined rhythm-matched cuts, kinetic UI callouts, and sharp color grading optimized for mobile ecommerce feeds.",
+          "results": [
+              "14 marketplace product videos produced",
+              "Consistent editing style across the Howell catalog",
+              "Improved product page engagement and buyer clarity"
+          ]
+      },
+      "video-editing-mid-layer": {
+          "shortDesc": "9 storytelling, self-development, science, and animated Reels/TikTok videos for MIDLAY (Mid Layer).",
+          "fullDesc": "9 narrative Reels and TikTok video productions for MIDLAY (Mid Layer), covering psychology, self-development, astronomy (NASA Artemis & Orion), biographical documentaries, and 2D character animation.",
+          "challenge": "Holding viewer retention for educational storytelling and deep narrative topics inside short-form vertical feeds.",
+          "solution": "Crafted atmospheric pacing, evocative typography, bespoke sound design, and layered narrative editing.",
+          "results": [
+              "9 storytelling & animated Reels/TikTok episodes",
+              "Cross-topic production from biographical essays to 2D animation",
+              "High watch-through retention on educational short-form content"
+          ]
+      },
+      "ai-video-lolypoly": {
+          "shortDesc": "9 Generative AI commercial showcase videos for LOLYPOLY featuring futuristic aesthetics and 2026 visual direction.",
+          "fullDesc": "9 Generative AI commercial video productions for LOLYPOLY, turning accessories, cases, and mobile lifestyle products into dynamic futuristic visual campaigns.",
+          "challenge": "Creating fresh, visually distinctive commercial lifestyle scenes efficiently without studio shoot constraints.",
+          "solution": "Combined cutting-edge Generative AI video synthesis with tight editorial pacing and glossy brand finishing.",
+          "results": [
+              "9 AI commercial showcase videos delivered",
+              "Distinctive futuristic campaign aesthetic for LOLYPOLY",
+              "Rapid campaign turnaround ready for social ads"
+          ]
+      },
+      "ai-ugc-howell": {
+          "shortDesc": "14 AI-powered UGC & product showcase videos for PT. Howell Niaga Indonesia cables, adapters, USB hubs, and headsets.",
+          "fullDesc": "Production of 14 AI-enhanced User Generated Content (UGC) and short-form vertical product showcase videos designed for PT. Howell Niaga Indonesia's high-volume social and marketplace channels.",
+          "challenge": "Scaling authentic, relatable vertical video variations across multiple tech SKUs simultaneously.",
+          "solution": "Engineered structured AI UGC hooks paired with clean product B-roll, kinetic captions, and conversion-focused CTAs.",
+          "results": [
+              "14 AI UGC showcase videos across key tech SKUs",
+              "Scroll-stopping opening hooks tailored for short-form algorithms",
+              "Scalable creative pipeline for marketplace growth"
+          ]
+      },
+      "ai-design-yuntea": {
+          "shortDesc": "5 Generative AI beverage campaign key visuals for YUN'TEA featuring fresh, vibrant F&B aesthetics.",
+          "fullDesc": "Generative AI commercial photography and key visual series for YUN'TEA, crafted to elevate drink textures, lighting, and refreshing brand storytelling across digital campaigns.",
+          "challenge": "Producing mouth-watering, studio-grade beverage hero visuals with distinctive lighting and composition.",
+          "solution": "Directed hyper-detailed AI food-photography workflows with post-production color grading and typography integration.",
+          "results": [
+              "5 F&B AI commercial key visuals delivered",
+              "Studio-quality splash, ice, and tea texture rendering",
+              "Campaign-ready creative assets for digital promotions"
+          ]
+      },
+      "advertising-saratoga-landing-page": {
+          "shortDesc": "11 Meta Ads creative variations crafted specifically for the Saratoga investment & digital landing page funnel.",
+          "fullDesc": "11 direct-response Meta Ads visual creatives designed to drive qualified traffic to Saratoga's digital landing page campaign with clear value propositions and trustworthy corporate tone.",
+          "challenge": "Translating financial/corporate messaging into clean ad creatives that pass strict compliance while converting clicks.",
+          "solution": "Built high-contrast editorial ad layouts testing multiple headline hooks, trust badges, and CTA hierarchies.",
+          "results": [
+              "11 A/B-ready Meta Ads creative variations",
+              "Unified landing-page-to-ad visual continuity",
+              "High-clarity typographic hierarchy for mobile feeds"
+          ]
+      },
+      "video-editing-andrey-ai-video-bootcamp": {
+          "shortDesc": "7 Generative AI video production modules & masterclass showcase projects for Andrey Pratama's Bootcamp.",
+          "fullDesc": "Curated showcase of 7 Generative AI video projects from Andrey Pratama's AI Video Bootcamp, spanning phased prompt-engineering homework, commercial specs, and AI prompt masterclasses.",
+          "challenge": "Demonstrating repeatable, production-grade AI video control across multi-scene narratives and commercial specs.",
+          "solution": "Executed consistent character framing, camera motion prompts, and seamless multi-shot editorial assembly.",
+          "results": [
+              "7 progressive AI video bootcamp modules completed",
+              "Consistent style & motion control across scenes",
+              "Production-ready commercial prompt frameworks"
+          ]
+      },
+      "graphic-design-brand-logos": {
+          "shortDesc": "10 custom brand logo identities created for diverse F&B, corporate, retail, and creative studio clients.",
+          "fullDesc": "A curated portfolio of 10 bespoke logo designs and visual brand marks crafted for businesses spanning culinary brands, technical enterprises, creative studios, and national anniversary emblems.",
+          "challenge": "Capturing each brand's distinct market positioning inside memorable, scalable logomarks.",
+          "solution": "Distilled brand values into clean geometric construction, custom typography, and versatile monochrome/color lockups.",
+          "results": [
+              "10 distinct brand logos delivered across industries",
+              "Full scalability from favicons to large-format print",
+              "Timeless brand marks built for commercial longevity"
+          ]
+      },
+      "graphic-design-eastern-depo": {
+          "shortDesc": "6 retail branding feeds, promotional brochures, and corporate greeting posters for CV. Eastern Depo.",
+          "fullDesc": "Graphic design and promotional visual suite for CV. Eastern Depo, covering social media branding feeds, printed product brochures, and national holiday greeting campaigns.",
+          "challenge": "Presenting hardware and retail distributor offerings cleanly while keeping seasonal brand posts engaging.",
+          "solution": "Balanced structured product catalog grids with bold brand color accents and clear promotional messaging.",
+          "results": [
+              "6 multi-format branding & brochure assets",
+              "Cohesive print-and-digital visual language",
+              "Polished B2B/B2C distributor presentation"
+          ]
+      },
+      "graphic-design-elvorindo": {
+          "shortDesc": "11 packaging, apparel label, Qyokazu poster, headband design, and QC card assets for Elvorindo.",
+          "fullDesc": "Comprehensive visual design package for Elvorindo & Qyokazu, encompassing hero product posters, unboxing stickers, apparel woven labels, multi-ratio social banners (4:3 & 9:16), and 10x15 cm QC cards.",
+          "challenge": "Maintaining crisp print legibility and cohesive product branding across both micro packaging labels and large campaign posters.",
+          "solution": "Delivered print-ready vector files and social-optimized ratio variants tailored to Qyokazu's modern aesthetic.",
+          "results": [
+              "11 print, packaging, and digital campaign assets",
+              "Exact print tolerances for stickers, labels, and QC cards",
+              "Ready-to-publish 4:3 and 9:16 social campaign variations"
+          ]
+      },
+      "graphic-design-howell": {
+          "shortDesc": "9 commercial product catalogs, marketplace promos, trade banners, and social feeds for PT. Howell Niaga Indonesia.",
+          "fullDesc": "Commercial graphic design collection for PT. Howell Niaga Indonesia covering Marketplace Hero Banners, B2B trade materials, product specification flyers, corporate brochures, and social feed grids.",
+          "challenge": "Unifying dozens of electronics and cable SKUs under one premium, recognizable marketplace visual system.",
+          "solution": "Developed modular spec badges, structured product lighting treatments, and conversion-oriented promo hierarchies.",
+          "results": [
+              "9 core catalog & promotional design templates",
+              "Clean Marketplace Storefront & B2B presentation",
+              "Scalable visual framework for ongoing SKU launches"
+          ]
+      },
+      "graphic-design-lamis-resto": {
+          "shortDesc": "3 culinary social media feeds and signature menu promo posters for Lamis Resto.",
+          "fullDesc": "Culinary visual design suite for Lamis Resto featuring appetizing menu highlight posters, seasonal promo banners, and cohesive Instagram feed layouts.",
+          "challenge": "Making signature dishes stand out in crowded culinary feeds while keeping menu pricing readable.",
+          "solution": "Paired warm food-focused color treatments with clean typographic menu callouts.",
+          "results": [
+              "3 culinary promo & feed designs delivered",
+              "Warm, appetizing brand presentation",
+              "Mobile-first menu legibility"
+          ]
+      },
+      "graphic-design-andrey-juice-united": {
+          "shortDesc": "12 vibrant social feed artworks & product campaign visuals for Juice United.",
+          "fullDesc": "12 fresh, high-energy social media graphic designs created for Juice United, spotlighting cold-pressed juice benefits, daily promos, and vibrant fruit visual storytelling.",
+          "challenge": "Sustaining visual variety across a high-frequency social content calendar without losing brand recognition.",
+          "solution": "Built bold color-blocked compositions paired with punchy health headlines and clean bottle cutouts.",
+          "results": [
+              "12 vibrant social media campaign visuals",
+              "Cohesive fresh & energetic F&B grid aesthetic",
+              "Engagement-ready Instagram/Meta feed formats"
+          ]
+      },
+      "graphic-design-andrey-kalceri-cafe": {
+          "shortDesc": "16 scheduled June promo visuals and split carousel parts for Kalceri Cafe.",
+          "fullDesc": "16 multi-part promotional visuals and Instagram feed graphics produced for Kalceri Cafe's June campaign calendar, balancing contemporary cafe culture with crisp promo offers.",
+          "challenge": "Coordinating seamless multi-slide feed storytelling across an entire month of scheduled cafe promotions.",
+          "solution": "Designed paired Part 1 / Part 2 visual spreads with warm lifestyle photography and clean promo typography.",
+          "results": [
+              "16 synchronized campaign visuals for June",
+              "Seamless carousel & split-grid visual flow",
+              "Consistent modern cafe brand identity"
+          ]
+      },
+      "graphic-design-andrey-lamis-resto": {
+          "shortDesc": "9 culinary feed artworks and dish spotlight campaigns for Lamis Resto.",
+          "fullDesc": "9 visual branding and promotional social media designs produced for Lamis Resto's digital campaign series, spotlighting signature dishes and dining atmosphere.",
+          "challenge": "Highlighting culinary texture and hospitality warmth inside structured social feed cards.",
+          "solution": "Applied editorial food styling frames, rich earth-toned accents, and clear dish callouts.",
+          "results": [
+              "9 cohesive culinary campaign artworks",
+              "Consistent Instagram grid storytelling",
+              "Enhanced visual appeal for signature dishes"
+          ]
+      },
+      "graphic-design-andrey-mind-mastery-tiktok": {
+          "shortDesc": "14 TikTok visual carousels & educational graphic cards for Mind Mastery Academy.",
+          "fullDesc": "14 high-retention educational TikTok carousel slides and graphic assets for Mind Mastery Academy, distilling mindset and subconscious programming principles into swipeable visuals.",
+          "challenge": "Turning abstract psychology and self-improvement concepts into scroll-stopping TikTok photo carousels.",
+          "solution": "Created bold minimalist typography paired with high-contrast dark/editorial slide templates.",
+          "results": [
+              "14 educational TikTok carousel visuals delivered",
+              "Readable, punchy hierarchy tailored for mobile swipe feeds",
+              "Strong visual branding across Mind Mastery Academy"
+          ]
+      },
+      "graphic-design-andrey-mirini-skincare": {
+          "shortDesc": "2 clean beauty & skincare promotional visuals for Mirini Skincare.",
+          "fullDesc": "Clean beauty visual branding artworks for Mirini Skincare, combining soft luminous lighting with refined editorial skincare typography.",
+          "challenge": "Projecting clinical trust and gentle luxury within minimalist social media visuals.",
+          "solution": "Designed airy, light-filled compositions highlighting texture purity and key ingredient benefits.",
+          "results": [
+              "2 clean beauty campaign artworks",
+              "Refined luxury skincare aesthetic",
+              "Ad-ready visual clarity"
+          ]
+      },
+      "graphic-design-andrey-onlymenjewellers": {
+          "shortDesc": "16 luxury men's jewelry visual artworks & product showcase cards for Onlymenjewellers.",
+          "fullDesc": "16 luxury men's jewelry social media and ad visuals for Onlymenjewellers, accentuating metallic reflections, stone details, and masculine editorial framing.",
+          "challenge": "Capturing fine ring and pendant craftsmanship with dramatic contrast suited for luxury buyers.",
+          "solution": "Styled dark-luxury backdrops, crisp specular highlights, and bold serif/sans-serif editorial lockups.",
+          "results": [
+              "16 luxury jewelry visual assets produced",
+              "Dramatic dark-editorial product presentation",
+              "High-perceived-value social & ad creatives"
+          ]
+      },
+      "graphic-design-andrey-saren-indah-bali": {
+          "shortDesc": "7 tropical hospitality & Bali resort visual cards for Saren Indah Bali.",
+          "fullDesc": "7 resort and hospitality visual marketing designs for Saren Indah Bali, showcasing Ubud-inspired serenity, boutique villas, and curated getaway experiences.",
+          "challenge": "Translating the tranquil atmosphere of Bali hospitality into clean digital booking visuals.",
+          "solution": "Combined lush tropical imagery with refined hospitality typography and relaxed negative space.",
+          "results": [
+              "7 hospitality visual assets delivered",
+              "Cohesive resort & villa campaign aesthetic",
+              "Booking-oriented visual storytelling"
+          ]
+      },
+      "graphic-design-andrey-uob-bank": {
+          "shortDesc": "7 corporate financial campaign visuals and lifestyle cards for UOB Bank.",
+          "fullDesc": "7 corporate digital campaign visuals created for UOB Bank initiatives, aligning banking credibility with modern lifestyle financial messaging.",
+          "challenge": "Communicating financial offers clearly while adhering to enterprise banking brand guidelines.",
+          "solution": "Crafted structured grid layouts using authoritative blue accents, clean typography, and crisp lifestyle photography.",
+          "results": [
+              "7 corporate financial campaign artworks",
+              "Strict alignment with enterprise visual identity",
+              "Clear, compliant promotional messaging"
+          ]
+      },
+      "video-editing-fkdb": {
+          "shortDesc": "10 institutional event recaps, milestone coverage, and documentary Reels for FKDB & partner enterprises.",
+          "fullDesc": "10 corporate documentary, milestone coverage, and social event Recap Reels produced for Forum Komunikasi Doa Bangsa (FKDB) — covering PT DBA exports, parliamentary visits, agricultural synergy, and anniversary galas.",
+          "challenge": "Turning formal institutional events into engaging, watchable documentary Reels for public audiences.",
+          "solution": "Structured clear journalistic storytelling with clean lower-thirds, kinetic captions, and dynamic event cuts.",
+          "results": [
+              "10 institutional event & milestone Reels delivered",
+              "Broad coverage across agro-exports, CSR, and education",
+              "Professional public-relations video standard"
+          ]
+      },
+      "video-editing-cari-tofu": {
+          "shortDesc": "19 viral animated comedy parodies & relatable 2D storytelling Reels for Cari Tofu.",
+          "fullDesc": "19 animated short-form comedy, social parody, and character storytelling videos produced for Cari Tofu, crafted for maximum shareability on Instagram Reels and TikTok.",
+          "challenge": "Sustaining sharp comedic timing and punchy visual gags across 19 fast-turnaround animated episodes.",
+          "solution": "Matched expressive 2D character cuts with tight sound effects, meme-ready captions, and rhythmic comedic beats.",
+          "results": [
+              "19 viral-style animated comedy Reels delivered",
+              "Highly shareable Indonesian pop-culture & slice-of-life humor",
+              "Consistent signature editing cadence for Cari Tofu"
+          ]
+      },
+      "video-editing-elvorindo": {
+          "shortDesc": "2 animated WhatsApp sticker packs & corporate gathering highlight videos for Elvorindo.",
+          "fullDesc": "Video editing and motion sticker package for Elvorindo, covering a lively corporate gathering highlight reel and custom animated WhatsApp brand stickers.",
+          "challenge": "Balancing warm community energy in event recaps alongside playful looping motion stickers.",
+          "solution": "Delivered rhythmic event highlight cuts and clean transparent-loop animated sticker sequences.",
+          "results": [
+              "2 engaging brand video & motion sticker deliverables",
+              "Capture of team spirit for internal & public sharing",
+              "Custom brand sticker animation ready for messaging"
+          ]
+      },
+      "video-editing-andrey-andreydigital-make-money-vads": {
+          "shortDesc": "5 high-converting direct-response performance video ads for andreydigital.id.",
+          "fullDesc": "5 direct-response video ads produced for andreydigital.id's digital product & income-scaling campaigns, engineered for maximum hook retention and click-through conversion.",
+          "challenge": "Capturing attention within the first 3 seconds on crowded Meta & TikTok ad feeds.",
+          "solution": "Combined bold kinetic typography, social-proof overlays, rapid B-roll cuts, and clear direct-response CTAs.",
+          "results": [
+              "5 performance video ad variations (Meta & TikTok ready)",
+              "Tested multi-angle hooks targeting digital entrepreneurs",
+              "High-energy editorial rhythm built for ad conversion"
+          ]
+      },
+      "video-editing-andrey-content-creator-ai": {
+          "shortDesc": "2 AI-assisted lifestyle vlog edits testing Sundanese recipe storytelling & prompt evaluation.",
+          "fullDesc": "2 creative AI content creator vlog productions combining conversational lifestyle storytelling with Generative AI visual experimentation.",
+          "challenge": "Blending natural human vlog warmth seamlessly with AI-generated sequences.",
+          "solution": "Applied smooth transitional pacing, upbeat audio mixing, and clean subtitle styling.",
+          "results": [
+              "2 AI creator vlog edits completed",
+              "Seamless blend of vlog narration and AI scenes",
+              "Engaging short-form educational storytelling"
+          ]
+      },
+      "video-editing-andrey-food-vlog-ai": {
+          "shortDesc": "6 multi-series Generative AI culinary vlog & Mixue vlogger commercial edits.",
+          "fullDesc": "6-episode AI culinary vlogger series combining AI presenter storytelling with appetizing food & beverage visuals tailored for viral F&B social feeds.",
+          "challenge": "Maintaining narrative flow and consistent visual energy across a multi-part AI vlogger series.",
+          "solution": "Unified sound design, crisp pacing, and appetizing color grading across all 6 episodes.",
+          "results": [
+              "6 serialized AI food vlog episodes delivered",
+              "Cohesive series branding and pacing",
+              "High visual appetite appeal for F&B audiences"
+          ]
+      },
+      "video-editing-andrey-ponds-acne-solution": {
+          "shortDesc": "9 serialized AI beauty commercial edits for Pond's Acne Solution.",
+          "fullDesc": "9-part AI-powered beauty and skincare commercial series showcasing Pond's Acne Solution benefits through modern digital spokespersons and crisp skincare motion graphics.",
+          "challenge": "Delivering clinical skincare credibility with sleek beauty commercial aesthetics across 9 episodes.",
+          "solution": "Applied clean luminous color correction, skincare benefit callouts, and smooth narrative pacing.",
+          "results": [
+              "9 Pond's Acne Solution AI commercial series edits",
+              "Polished beauty & skincare visual consistency",
+              "Format-ready for short-form beauty campaigns"
+          ]
+      },
+      "ai-design-aussie-sawit": {
+          "shortDesc": "6 AI promotional visuals & educational carousel slides for Aussie Sawit agribusiness.",
+          "fullDesc": "6-piece Generative AI visual suite for Aussie Sawit, blending agribusiness authenticity with modern promotional single-image and educational carousel layouts.",
+          "challenge": "Presenting agricultural products with elevated editorial aesthetics suited for digital education and ads.",
+          "solution": "Generated realistic plantation & harvest imagery paired with clean infographics and swipeable carousel formatting.",
+          "results": [
+              "6 AI agribusiness single & carousel visuals",
+              "Clear educational slide hierarchy",
+              "Modernized visual branding for Aussie Sawit"
+          ]
+      },
+      "ai-design-belayang-food-bali": {
+          "shortDesc": "3 Generative AI Balinese culinary hero concepts for Belayang Food Bali.",
+          "fullDesc": "3 bespoke Generative AI food photography concepts showcasing Belayang Food Bali's authentic Balinese dishes with rich studio-grade lighting and cultural garnish details.",
+          "challenge": "Capturing authentic Balinese culinary warmth and rich spice textures without a physical studio shoot.",
+          "solution": "Directed custom AI culinary lighting prompts with refined plating styling and brand framing.",
+          "results": [
+              "3 studio-grade AI culinary hero visuals",
+              "Authentic Balinese dish presentation",
+              "Ready for social menus and digital ads"
+          ]
+      },
+      "ai-design-bhakti-utama": {
+          "shortDesc": "6 inspirational AI visual artworks created for Bhakti Utama Foundation campaigns.",
+          "fullDesc": "6 AI-generated visual campaign artworks created for Bhakti Utama Foundation, communicating social empathy, community uplift, and organizational warmth.",
+          "challenge": "Illustrating diverse community and charitable initiatives with emotional resonance and visual polish.",
+          "solution": "Crafted warm storytelling scenes powered by Generative AI paired with clean foundation typography.",
+          "results": [
+              "6 foundation campaign AI artworks delivered",
+              "Consistent warm & trustworthy visual tone",
+              "Versatile for social awareness & fundraising posts"
+          ]
+      },
+      "ai-design-freelancer-ecourse": {
+          "shortDesc": "3 modern editorial AI campaign visuals for a Freelancer E-Course program.",
+          "fullDesc": "3 Generative AI promotional artworks tailored for an online Freelancer E-Course, spotlighting remote career freedom, digital workspace aesthetics, and course enrollment CTAs.",
+          "challenge": "Differentiating an online course visually from generic stock-photo education ads.",
+          "solution": "Produced sleek editorial workspace concepts with bold headline hierarchy and modern color grading.",
+          "results": [
+              "3 distinctive e-course promotional visuals",
+              "Aspirational remote-work aesthetic",
+              "High contrast for ad feed stand-out"
+          ]
+      },
+      "ai-design-howell-flash-sale": {
+          "shortDesc": "12 high-impact AI ecommerce banners & product highlights for Howell Flash Sale.",
+          "fullDesc": "12 conversion-focused AI visual concepts and ecommerce banners built for PT. Howell Niaga Indonesia's Flash Sale events, pairing dynamic 3D-like backgrounds with crisp hardware showcases.",
+          "challenge": "Driving urgency and premium tech appeal simultaneously across high-volume marketplace sale events.",
+          "solution": "Combined bold sale typography, dramatic AI-lit tech environments, and high-visibility discount badges.",
+          "results": [
+              "12 Flash Sale ecommerce & social visuals",
+              "Uniform high-impact promotional system",
+              "Ready-to-deploy marketplace campaign pack"
+          ]
+      },
+      "motion-graphics-se-indonesia": {
+          "shortDesc": "2D/3D prompt-generated culinary & brand motion showcase for SE Indonesia.",
+          "fullDesc": "Custom prompt-driven motion graphics production for SE Indonesia, transforming culinary brand concepts into fluid animated storytelling.",
+          "challenge": "Translating brand moodboards into seamless motion with rich food textures.",
+          "solution": "Integrated prompt-engineered motion sequences with clean kinetic transitions and sound pacing.",
+          "results": [
+              "High-impact culinary motion video delivered",
+              "Smooth visual transitions and rich textures",
+              "Brand-aligned storytelling"
+          ]
+      },
+      "advertising-andreydigital-make-money": {
+          "shortDesc": "11 direct-response Meta Ads visual creatives for andreydigital.id.",
+          "fullDesc": "11 static & carousel Meta Ads creatives built for andreydigital.id, testing diverse copy angles, income milestones, and urgent conversion hooks.",
+          "challenge": "Combating ad fatigue across high-spend direct-response campaigns.",
+          "solution": "Produced 11 visually varied ad archetypes using bold typographic emphasis, clean UI mockups, and proven ad framing.",
+          "results": [
+              "11 direct-response ad variations delivered",
+              "Diverse visual hooks built for A/B testing",
+              "Mobile-optimized readability in Meta feeds"
+          ]
+      },
+      "advertising-aussie-sawit-ads": {
+          "shortDesc": "6 performance advertising creatives tailored for Aussie Sawit's agricultural market.",
+          "fullDesc": "6 targeted digital advertising visuals designed for Aussie Sawit, combining relatable agribusiness visuals with persuasive benefit callouts.",
+          "challenge": "Making technical agricultural value propositions immediately clear to growers and buyers on mobile.",
+          "solution": "Structured crisp benefit badges, real-world field aesthetics, and high-contrast CTA buttons.",
+          "results": [
+              "6 campaign-ready Meta Ads creatives",
+              "Clear benefit communication for agribusiness buyers",
+              "Strong visual contrast on social feeds"
+          ]
+      },
+      "advertising-howell-official-store": {
+          "shortDesc": "6 marketplace & social performance ad visuals for PT. Howell Niaga Indonesia.",
+          "fullDesc": "6 direct-response advertising visuals crafted for PT. Howell Niaga Indonesia's official online store, spotlighting flagship cables, hubs, and accessories.",
+          "challenge": "Turning technical accessories into irresistible impulse-buy social and marketplace ads.",
+          "solution": "Highlighted durable build cues, pricing badges, and studio-lit product hero shots.",
+          "results": [
+              "6 conversion-oriented ad creatives",
+              "Consistent Howell Official Store branding",
+              "Optimized for Meta & marketplace traffic campaigns"
+          ]
+      },
+      "youtube-doa-bangsa-tv": {
+          "shortDesc": "3 institutional YouTube channel branding & 16:9 thumbnail visuals for Doa Bangsa TV.",
+          "fullDesc": "YouTube channel visual packaging for Doa Bangsa TV, including 16:9 documentary/educational thumbnails and channel homepage branding highlighting FKDB programs.",
+          "challenge": "Establishing broadcast-grade visual credibility for institutional documentaries and educational broadcasts.",
+          "solution": "Built structured 16:9 thumbnail grids with crisp subject isolation and legible headline framing.",
+          "results": [
+              "3 YouTube channel & 16:9 thumbnail designs",
+              "Broadcast-inspired institutional look",
+              "High click-through readability across devices"
+          ]
+      },
+      "youtube-mind-mastery": {
+          "shortDesc": "5 YouTube thumbnails & e-learning course packaging visuals for Mind Mastery Academy.",
+          "fullDesc": "5-piece YouTube and e-learning packaging suite for Mind Mastery Academy, including official 16:9 thumbnails, 21-day meditation series art, and course bundle visuals.",
+          "challenge": "Conveying calm mental focus alongside compelling course enrollment value.",
+          "solution": "Combined atmospheric mindfulness imagery with high-contrast serif/sans typography and course bundle badges.",
+          "results": [
+              "5 YouTube & e-learning packaging assets",
+              "Consistent series visual identity",
+              "Designed for high CTR on YouTube & course portals"
+          ]
+      },
+      "web-howell-stockflow": {
+          "shortDesc": "Internal stock management web app built with Next.js, TypeScript, and PostgreSQL for Howell.",
+          "fullDesc": "Custom internal web application engineered end-to-end by Wildan Firdaus to manage PT. Howell Niaga Indonesia's stock workflows, SKU monitoring, and warehouse data synchronization.",
+          "challenge": "Replacing fragmented manual spreadsheets with a fast, reliable real-time stock tracking portal hosted on internal infrastructure.",
+          "solution": "Architected a Next.js & TypeScript web app backed by PostgreSQL with clean operational tables and role-safe workflows.",
+          "role": "Web Developer",
+          "deployment": "Internal • VPS data"
+      },
+      "web-howell-inventory": {
+          "shortDesc": "Internal inventory monitoring portal built with Next.js, TypeScript, and PostgreSQL for Howell.",
+          "fullDesc": "Dedicated internal inventory tracking portal designed and developed by Wildan Firdaus to streamline stock audits, SKU categorization, and internal warehouse visibility.",
+          "challenge": "Giving operations teams instant visibility into SKU inventory levels across categories without manual reconciliation.",
+          "solution": "Built a structured Next.js + PostgreSQL interface with fast filtering, audit status indicators, and responsive views.",
+          "role": "Web Developer",
+          "deployment": "Internal • VPS data"
+      },
+      "web-howell-spin-win": {
+          "shortDesc": "Interactive customer reward spin-wheel web app deployed live at spin-howell.vercel.app.",
+          "fullDesc": "Interactive Spin & Win promotional web experience designed and built from scratch by Wildan Firdaus for PT. Howell Niaga Indonesia, featuring animated wheel mechanics and live prize fulfillment.",
+          "challenge": "Creating a smooth, playful gamified promo experience that runs effortlessly on mobile browsers during live events.",
+          "solution": "Engineered a responsive web app powered by Supabase and Next.js, featuring smooth animation curves and instant reward validation.",
+          "results": ["Interactive Spin & Win promo experience", "Custom UI & responsive prize wheel mechanics", "Realtime prize & event tracking with Supabase", "Designed & built end-to-end by Wildan Firdaus"],
+          "role": "Website design & development",
+          "deployment": "Live • Vercel & Supabase"
+      },
+      "web-howell-catch-win": {
+          "shortDesc": "Interactive Catch & Win promo minigame website deployed live at catch-howell.vercel.app.",
+          "fullDesc": "Fast-paced interactive Catch & Win promotional game website crafted end-to-end by Wildan Firdaus for Howell engagement campaigns.",
+          "challenge": "Delivering responsive touch/mouse gameplay inside a lightweight, instant-loading campaign microsite.",
+          "solution": "Built an interactive React/Next.js game loop with live scoring, mobile optimization, and Supabase backend integration.",
+          "results": ["Interactive browser mini-game for Howell promos", "Smooth touch & desktop gameplay controls", "Supabase backend connected to live deployment", "Designed & built end-to-end by Wildan Firdaus"],
+          "role": "Website design & development",
+          "deployment": "Live • Vercel"
+      },
+      "web-nadia-bakery": {
+          "shortDesc": "Official artisan bakery storefront & brand website designed and deployed at nadiabakery.id.",
+          "fullDesc": "Complete brand website and digital catalog built end-to-end by Wildan Firdaus for Nadia Bakery, presenting artisan pastry collections, brand storytelling, and direct ordering journeys.",
+          "challenge": "Translating the warm, handcrafted artisan feel of Nadia Bakery into an inviting, fast-loading storefront website.",
+          "solution": "Designed an editorial food photography showcase with intuitive navigation, warm typography, and responsive mobile ordering links.",
+          "results": ["Official artisan storefront live on nadiabakery.id", "Full brand storytelling and pastry catalog showcase", "Responsive UI for desktop and mobile shoppers", "Designed & built end-to-end by Wildan Firdaus"],
+          "role": "Website design & development",
+          "deployment": "Live • nadiabakery.id"
+      },
+      "web-howell-indocomtech-registration": {
+          "shortDesc": "Visitor registration web app for Howell at Indocomtech 2026, built from scratch and production-ready.",
+          "fullDesc": "Dedicated event visitor registration website built for PT. Howell Niaga Indonesia at Indocomtech 2026, capturing visitor profiles, business categories, and product interest inquiries.",
+          "challenge": "Building a smooth booth check-in & lead capture flow that handles diverse visitor categories on phones and tablets.",
+          "solution": "Designed a clean, mobile-first registration flow organizing personal details, visitor type, company info, and Howell product interests.",
+          "results": ["Indocomtech 2026 event visitor registration portal", "Visitor categories & Howell product interest selector", "Structured responsive layout for mobile & desktop", "Designed & built end-to-end by Wildan Firdaus"],
+          "role": "Website design & development",
+          "deployment": "Live • Indocomtech 2026"
+      }
+  };
+
+  function getLocalizedProject(p) {
+    if (!p || getLang() !== 'en') return p;
+    const ov = EN_PROJECTS[p.id];
+    if (!ov) return p;
+    return Object.assign({}, p, ov);
+  }
+
+  function translateItemLabelToEn(str, itemDesc) {
+    if (!str && !itemDesc) return 'Artwork';
+    let s = String(str || '').replace(/\s{2,}/g, ' ').trim();
+    const desc = String(itemDesc || '');
+
+    // Check full itemDesc or FKDB/News first
+    if (/Forum Komunikasi Doa Bangsa \(FKDB\) bersama Palang Merah/i.test(s + ' ' + desc)) {
+      return 'FKDB & Red Cross Blood Drive Coverage';
+    }
+    if (/animasi refleksi tahun 2026/i.test(s + ' ' + desc)) {
+      return '2026 Reflection Animation (Part 2)';
+    }
+
+    const exactMap = {
+      'Karya': 'Artwork',
+      'Gen-Z Pulang Kerja': 'Gen-Z After Work',
+      'Ghibah Kantor': 'Office Gossip',
+      'Customer Datang': 'When Customers Arrive',
+      'Pegel-Pegel': 'Muscle Aches',
+      'Kerja Jaman Batu': 'Stone-Age Grind',
+      'Kerja Kompak': 'Teamwork in Sync',
+      'Sisca Berpikir': 'Sisca Thinking',
+      'Parodi Agak Laen': 'Agak Laen Comedy Parody',
+      'Bisnis Usai Ngantor': 'After-Hours Side Hustle',
+      'Vlog Evaluasi Prompt AI': 'AI Prompt Review Vlog',
+      'Resep Vlog Ala Sunda': 'Sundanese Recipe Vlog',
+      'Kilas Balik 2025': '2025 Year in Review',
+      'Refleksi 2026 (Part 2)': '2026 Reflection (Part 2)',
+      'Self Development — Kita Juga Lagi Berproses': 'Self Development — We Are All a Work in Progress',
+      'Bongkar Rahasia Nambah 3 JUTA Per Minggu': 'Unlocking +3M Weekly Income Strategy',
+      'BONGKAR STRATEGI HASILKAN JUTAAN RUPIAH PER MINGGU': 'Strategy to Generate Millions Weekly',
+      'Monetisasi Skill Jadi Cuan dari Produk Digital': 'Monetize Skills via Digital Products',
+      'Stiker Wa': 'Animated WhatsApp Stickers',
+      'Gathering Elvorindo 2': 'Elvorindo Gathering #2',
+      'Bansos': 'Social Aid Parody',
+      'Belum ngapa ngapain.': 'Before Even Getting Started',
+      'Bener apa kata @gadgetins )': 'Just Like @gadgetins Said',
+      'Gabawa kes': 'Forgot the Cash',
+      'Horor Final': 'Horror Comedy Final',
+      'Hujan 2': 'Rainy Day #2',
+      'Kelakuan warga +62': 'Everyday +62 Citizen Antics',
+      'Konten sedih.': 'Emotional Story Reel',
+      'Laki laki tidak bercerita': 'Guys Never Overshare',
+      'Maafkan anakmu ini.': 'Forgive Your Kid Parody',
+      'Nyalain Lampu di mobil.': 'Car Dome Light Comedy',
+      'Pengemis.': 'Street Parody Skit',
+      'SAWIT.': 'Palm Oil Satire Skit',
+      'Tips menyalurkan uang.': 'Smart Money Tips Parody',
+      'agak laen': 'Agak Laen Parody'
+    };
+    if (exactMap[s]) return exactMap[s];
+
+    s = s
+      .replace(/^Video komersial AI showcase produk LOLYPOLY/i, 'LOLYPOLY AI Commercial Video Showcase')
+      .replace(/\bMixue AI Vlogger Seri (\d+)/i, 'Mixue AI Vlogger Series $1')
+      .replace(/\bPond's Acne Solution Seri (\d+(?:\.\d+)?)/i, "Pond's Acne Solution Series $1")
+      .replace(/\bCari Tofu Seri (\d+)/i, 'Cari Tofu Series $1')
+      .replace(/\bFood Vlog AI Seri (\d+)/i, 'Food Vlog AI Series $1')
+      .replace(/\bPromo Visual (\d+) Juni Part 2/i, 'June $1 Promo Visual (Part 2)')
+      .replace(/\bPromo Visual (\d+) Juni/i, 'June $1 Promo Visual')
+      .replace(/\bPoster Utama\b/i, 'Main Poster')
+      .replace(/\bDesign Bando\b/i, 'Headband Design')
+      .replace(/\bLabel Pakaian Hijau Tua Modern\b/i, 'Modern Dark-Green Apparel Label')
+      .replace(/\bStiker Unboxing Packaging\b/i, 'Packaging Unboxing Sticker')
+      .replace(/\bRasio (\d+:\d+)/i, '$1 Ratio')
+      .replace(/\bKabel HDMI to Type C\b/gi, 'HDMI to Type-C Cable')
+      .replace(/\bKabel HDMI to HDMI\b/gi, 'HDMI to HDMI Cable')
+      .replace(/\bKabel USB A to Type C\b/gi, 'USB-A to Type-C Cable')
+      .replace(/\bKabel Data USB A to C\b/gi, 'USB-A to USB-C Data Cable')
+      .replace(/\bKabel Data Type C to C\b/gi, 'Type-C to Type-C Data Cable')
+      .replace(/\bKabel Data 4in1 65W\b/gi, '4-in-1 65W Data Cable')
+      .replace(/\bKabel Data\b/gi, 'Data Cable')
+      .replace(/\bKabel LAN\b/gi, 'LAN Cable')
+      .replace(/\bKabel HDMI\b/gi, 'HDMI Cable')
+      .replace(/\bKabel Audio\b/gi, 'Audio Cable')
+      .replace(/\bKabel Power\b/gi, 'Power Cable')
+      .replace(/\bKabel\b/gi, 'Cable')
+      .replace(/\bInspirasi Kemandirian & Edukasi\b/i, 'Independence & Education Inspiration')
+      .replace(/\bChannel Homepage & Liputan FKDB\b/i, 'Channel Homepage & FKDB Coverage')
+      .replace(/\bProgram Liputan FKDB Doa Bangsa TV\b/i, 'Doa Bangsa TV FKDB Coverage Program')
+      .replace(/\bMemprogram Ulang Pikiran Bawah Sadar\b/i, 'Reprogramming the Subconscious Mind')
+      .replace(/\bMemprogram Ulang Pikiran Series\b/i, 'Mind Reprogramming Series')
+      .replace(/\bE[- ]Learning Meditasi 10 Hari Fokus & Produktif\b/i, '10-Day Focus & Productivity Meditation Course')
+      .replace(/\bPromo Bundling E-Learning Pack\b/i, 'E-Learning Bundle Promo Pack')
+      .replace(/\bHari Konsumen Nasional\b/gi, 'National Consumer Day')
+      .replace(/\bSelamat dan [Ss]ukses\b/gi, 'Congratulations & Best Wishes')
+      .replace(/\bHari Jadi Kota Jogja 268 Tahun\b/gi, 'Yogyakarta 268th Anniversary')
+      .replace(/\bSimpel Ucapan\b/gi, 'Greeting Card —')
+      .replace(/\bHari Buruh Internasional\b/gi, 'International Labour Day')
+      .replace(/\bHari Buruh\b/gi, 'Labour Day')
+      .replace(/\bStiker Unboxing\b/gi, 'Unboxing Sticker')
+      .replace(/\bKelulusan \(Pendidikan\)/gi, 'Graduation (Education)')
+      .replace(/\bHari Tempe Nasional\b/gi, 'National Tempe Day')
+      .replace(/\bKartu Ucapan\b/gi, 'Greeting Card —')
+      .replace(/\bMengenal Produk dan jasa\b/gi, 'Discover Our Products & Services')
+      .replace(/\bSalinan dari\b/gi, '')
+      .replace(/\bThumbnail final\b/gi, 'Final Thumbnail')
+      .replace(/\bStiker daun\b/gi, 'Leaf Sticker')
+      .replace(/\bTahun baru islam\b/gi, 'Islamic New Year')
+      .replace(/\bTurut berduka\b/gi, 'Condolences Tribute')
+      .replace(/\bSampul Mid Layer\b/gi, 'Mid Layer Cover')
+      .replace(/\bBerita Terpopuler Mei\b/gi, 'May Top News')
+      .replace(/\bCaurausel Kilas Balik\b/gi, 'Year-in-Review Carousel')
+      .replace(/\bKilas Balik FKDB Cover\b/gi, 'FKDB Year-in-Review Cover')
+      .replace(/\bFKDB Sepekan\b/gi, 'FKDB Weekly')
+      .replace(/\bBanner 17 Agustus\b/gi, 'August 17 Independence Banner')
+      .replace(/\bPupuk Fosfat Kreasi\b/gi, 'Phosphate Fertilizer Creative')
+      .replace(/\bSertifikat Pelatihan\b/gi, 'Training Certificate')
+      .replace(/\bTimnas Indonesia\b/gi, 'Indonesia National Team')
+      .replace(/\bBanner SMK salah\b/gi, 'Vocational School Banner Concept')
+      .replace(/\bLaporan Kinerja Media Sosial\b/gi, 'Social Media Performance Report')
+      .replace(/\bBanner Idul Adha\b/gi, 'Eid al-Adha Banner')
+      .replace(/\bFlyer Idul Fitri\b/gi, 'Eid al-Fitr Flyer')
+      .replace(/\bTwibbon Idul Fitri\b/gi, 'Eid al-Fitr Twibbon')
+      .replace(/\bTwibbon Idul Adha\b/gi, 'Eid al-Adha Twibbon')
+      .replace(/\bSticker Tempe Daun\b/gi, 'Tempe Leaf Sticker')
+      .replace(/\bHARLAH PANCASILA\b/gi, 'Pancasila Day')
+      .replace(/\bHARDIKNAS\b/gi, 'National Education Day')
+      .replace(/\bHUT TNI AU\b/gi, 'Air Force Anniversary')
+      .replace(/\bHUT Bhayangkara\b/gi, 'National Police Anniversary')
+      .replace(/\bHUT FKDB\b/gi, 'FKDB Anniversary')
+      .replace(/\b1 Dekade \(10th Anniversary\)/gi, '10th Anniversary')
+      .replace(/\bpiksel\b/gi, 'px')
+      .replace(/\bJuni\b/g, 'June')
+      .replace(/^Sukabumi, 28 Oktober 2025.*/i, 'PT DBA Maiden Agro Export Documentary (57.6 MT)')
+      .replace(/^Kunjungan Wakil Ketua DPR RI.*/i, 'Parliamentary Deputy Speaker Visit to Tempe Azaki')
+      .replace(/^Sinergi FKDB dan Baharkam Polri.*/i, 'FKDB & National Police Corn Cultivation Synergy')
+      .replace(/^PT Azaki Food Internasional.*/i, 'PT Azaki Food at IPB Alumni Festival 2025')
+      .replace(/^Acara puncak Milad ke-15.*/i, 'YPPDB 15th Anniversary Celebration Recap')
+      .replace(/^Hallo Sobat FKDB.*/i, 'Doa Bangsa Pavilion MoU Signing Highlight')
+      .replace(/^Dirgahayu Republik Indonesia.*/i, 'FKDB Independence Day Team Games Recap')
+      .replace(/^Forum Komunikasi Doa Bangsa \(FKDB\) bersama.*/i, 'FKDB & Red Cross Blood Drive Coverage')
+      .replace(/^FKDB menggelar Rapat Kerja.*/i, 'FKDB 2026 Annual Business Unit Work Meeting')
+      .replace(/\bTanpa judul\b/i, 'Untitled');
+
+    s = s.replace(/\s+#\S+/g, '').replace(/\s*—\s*$/g, '').replace(/\s{2,}/g, ' ').trim();
+    if (exactMap[s]) return exactMap[s];
+    return s;
   }
 
   const showMoreWrap = document.getElementById('show-more-wrap');
@@ -3525,7 +4167,7 @@ function initPortfolio() {
       const escapedClient = client.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       label = label.replace(new RegExp('^' + escapedClient + '\\s*[—–:-]\\s*', 'i'), '');
     }
-    return label
+    const cleaned = label
       .replace(/\.(?:mp4|mov|webm|jpe?g|png|webp|gif|pdf)$/i, '')
       .replace(/^Brand Logo\s+\d+\s*[—–:-]\s*/i, '')
       .replace(/^\d+[_.\s-]+/, '')
@@ -3536,10 +4178,11 @@ function initPortfolio() {
       .replace(/\s+(?:Final|Revisi|Fix)$/i, '')
       .replace(/\s{2,}/g, ' ')
       .trim();
+    return getLang() === 'en' ? translateItemLabelToEn(cleaned) : cleaned;
   }
 
   function itemDisplayLabel(item, client, isVideo) {
-    if (!item) return 'Karya';
+    if (!item) return pt('Karya', 'Artwork');
     let s = item.name || '';
     s = s.replace(/\.(?:mp4|mov|webm|jpe?g|png|webp|gif|pdf)$/i, '');
     s = s.replace(/\s*-\s*Voice.*$/i, '');
@@ -3601,12 +4244,17 @@ function initPortfolio() {
     if (/^Video animasi kilas balik 2025/i.test(s)) s = 'Kilas Balik 2025';
     if (/^Video animasi refleksi/i.test(s)) s = 'Refleksi 2026 (Part 2)';
 
-    // Keep it short: max 45 characters
-    if (s.length > 45) {
-      s = s.split(' ').slice(0, 5).join(' ');
+    let out = s || pt('Karya', 'Artwork');
+    if (getLang() === 'en') {
+      out = translateItemLabelToEn(out, item && item.desc);
     }
 
-    return s || 'Karya';
+    // Keep it short: max 45 characters
+    if (out.length > 45) {
+      out = out.split(' ').slice(0, 6).join(' ');
+    }
+
+    return out || pt('Karya', 'Artwork');
   }
 
     function createProjectCard(p, idx) {
@@ -3614,7 +4262,7 @@ function initPortfolio() {
     card.className = 'project-card';
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
-    card.setAttribute('aria-label', 'Lihat koleksi ' + projectTitle(p.title));
+    card.setAttribute('aria-label', pt('Lihat koleksi ', 'View collection ') + projectTitle(p.title));
     card.addEventListener('keydown', e => {
       if (e.target === card && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openModal(p); }
     });
@@ -3631,21 +4279,21 @@ function initPortfolio() {
         ${isWebsitePreview ? `
           <div class="website-preview-window">
             ${p.websitePreviewImage ? `
-              <img class="website-preview-still" src="${p.websitePreviewImage}" alt="Screenshot asli ${projectTitle(p.title)}" loading="lazy" decoding="async">
+              <img class="website-preview-still" src="${p.websitePreviewImage}" alt="${pt('Screenshot asli ', 'Actual screenshot of ')}${projectTitle(p.title)}" loading="lazy" decoding="async">
               <span class="website-preview-label" aria-hidden="true">${pt("TAMPILAN WEBSITE", "WEBSITE PREVIEW")}</span>
             ` : `
-              <iframe class="website-preview-frame" src="${p.websiteUrl}" loading="lazy" title="Website live ${projectTitle(p.title)}" referrerpolicy="strict-origin-when-cross-origin" aria-hidden="true" tabindex="-1"></iframe>
+              <iframe class="website-preview-frame" src="${p.websiteUrl}" loading="lazy" title="${pt('Website live ', 'Live website ')}${projectTitle(p.title)}" referrerpolicy="strict-origin-when-cross-origin" aria-hidden="true" tabindex="-1"></iframe>
               <span class="website-preview-label" aria-hidden="true">${pt("WEBSITE LIVE", "LIVE WEBSITE")}</span>
             `}
           </div>
         ` : isCardVid ? `
           <div class="video-poster-fallback">
             <div class="video-poster-icon">▶</div>
-            <span class="video-poster-badge">${p.client} • ${p.categoryName}</span>
+            <span class="video-poster-badge">${p.client} • ${getCategoryLabel(p.category, p.categoryName)}</span>
           </div>
           <video data-src="${p.thumbnail.includes('#t=') ? p.thumbnail : p.thumbnail + '#t=0.5'}" class="card-video-thumb" loop muted playsinline preload="none"></video>
         ` : `
-          <img src="${p.thumbnail}" alt="Pratinjau ${projectTitle(p.title)}" ${loadingAttr} ${decodingAttr}${thumbImgStyle}>
+          <img src="${p.thumbnail}" alt="${pt('Pratinjau ', 'Preview ')}${projectTitle(p.title)}" ${loadingAttr} ${decodingAttr}${thumbImgStyle}>
         `}
         <span class="collection-open" aria-hidden="true">↗</span>
       </div>
@@ -3664,7 +4312,7 @@ function initPortfolio() {
         fallback.className = 'project-thumb-load-fallback';
         fallback.textContent = projectTitle(p.title);
         fallback.setAttribute('role', 'img');
-        fallback.setAttribute('aria-label', 'Pratinjau tidak tersedia: ' + projectTitle(p.title));
+        fallback.setAttribute('aria-label', pt('Pratinjau tidak tersedia: ', 'Preview unavailable: ') + projectTitle(p.title));
         thumb.appendChild(fallback);
         thumbImg.remove();
       }, { once: true });
@@ -3764,9 +4412,10 @@ function initPortfolio() {
 
 
   // Modal Open Function for Brand Folders & Artwork Assets
-  function openModal(project) {
+  function openModal(rawProject) {
     if (!modalBackdrop || !modalBody) return;
-    activeProject = project;
+    const project = getLocalizedProject(rawProject);
+    activeProject = rawProject;
 
     // Capture exact scroll position before opening modal
     const curY = (window.lenis && typeof window.lenis.scroll === 'number')
@@ -3801,7 +4450,7 @@ function initPortfolio() {
       <div class="collection-intro"><span>${getCategoryLabel(project.category, project.categoryName)} / ${project.client}</span><h2 class="modal-project-title" id="collection-title">${projectTitle(project.title)}</h2><p>${project.items?.length ? project.items.length + ' ' + pt('karya dalam koleksi', 'works in collection') : (project.internalProject ? pt('Aplikasi internal • VPS', 'Internal app • VPS') : (project.websiteUrl ? pt('Website live', 'Live website') : pt('Ringkasan proyek', 'Project overview')))}</p></div>
       <div class="modal-media" id="modal-main-media" style="position:relative; background:${initialEmbedBg};" onclick="${(!isVideo && !isBunny && !isLiveWebsite) ? `window.openZoomViewerForProject('${project.id}', 0)` : ''}">
         ${isLiveWebsite ? `
-          <iframe src="${project.websiteUrl}" title="Website live ${projectTitle(project.title)}" loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; inset:0; width:100%; height:100%; border:0;" allowfullscreen></iframe>
+          <iframe src="${project.websiteUrl}" title="${pt('Website live ', 'Live website ')}${projectTitle(project.title)}" loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; inset:0; width:100%; height:100%; border:0;" allowfullscreen></iframe>
         ` : isBunny ? `
           <div class="bunny-player-box" style="position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
             <iframe src="${bunnyEmbedSrc}" loading="lazy" style="border:0; position:absolute; top:0; left:0; height:100%; width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
@@ -3840,10 +4489,10 @@ function initPortfolio() {
               const isLogoItem = !!item.bg;
 
               return `
-                <button type="button" class="modal-folder-item ${isItemVid ? 'is-video-item' : 'is-image-item'}" onclick="window.onItemClick('${project.id}', ${idx}, ${isItemVid})" aria-label="${isItemVid ? 'Putar' : 'Perbesar'} ${itemDisplayLabel(item, project.client, isItemVid)}">
+                <button type="button" class="modal-folder-item ${isItemVid ? 'is-video-item' : 'is-image-item'}" onclick="window.onItemClick('${project.id}', ${idx}, ${isItemVid})" aria-label="${isItemVid ? pt('Putar', 'Play') : pt('Perbesar', 'Zoom')} ${itemDisplayLabel(item, project.client, isItemVid)}">
                   <div class="collection-artwork" style="background: ${itemBg};">
                     ${isBunnyItem ? 
-                      `<img src="${coverSrc}" alt="Pratinjau ${itemDisplayLabel(item, project.client, true)}" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+                      `<img src="${coverSrc}" alt="${pt('Pratinjau ', 'Preview ')}${itemDisplayLabel(item, project.client, true)}" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                        <div class="video-poster-fallback" style="opacity: 1; display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; background: rgba(0,0,0,0.35);">
                          <div class="video-poster-icon" style="width:36px;height:36px;font-size:1rem; border-radius:50%; background:rgba(207,128,71,0.95); color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 15px rgba(207,128,71,0.5);">▶</div>
                        </div>` : 
@@ -3874,7 +4523,7 @@ function initPortfolio() {
       </div>
 
       ${project.category === 'web' ? `
-        <section class="website-project-meta" aria-label="Ringkasan proyek website">
+        <section class="website-project-meta" aria-label="${pt('Ringkasan proyek website', 'Website project overview')}">
           <div class="website-project-meta__item"><span>${pt('PERAN', 'ROLE')}</span><strong>${cleanPortfolioCopy(project.role || 'Website development')}</strong></div>
           <div class="website-project-meta__item"><span>${pt('TEKNOLOGI', 'STACK')}</span><div class="website-project-stack">${(project.stack || []).map(technology => `<span class="website-project-stack__tag">${cleanPortfolioCopy(technology)}</span>`).join('')}</div></div>
           <div class="website-project-meta__item"><span>DEPLOYMENT</span><strong>${cleanPortfolioCopy(project.deployment || (project.websiteUrl ? 'Public website' : 'Internal'))}</strong></div>
@@ -4053,7 +4702,7 @@ function initPortfolio() {
   let touchStartX = 0, touchStartY = 0;
   let touchOriginX = 0, touchOriginY = 0;
 
-  window.openZoomViewer = function(galleryItems, startIndex = 0, folderTitle = 'Preview Foto') {
+  window.openZoomViewer = function(galleryItems, startIndex = 0, folderTitle = pt('Preview Foto', 'Photo Preview')) {
     if (!zoomModal || !zoomImg || !galleryItems || galleryItems.length === 0) return;
 
     activeGallery = galleryItems.filter(item => item.img && !item.video);
@@ -4085,7 +4734,7 @@ function initPortfolio() {
     if (!item) return;
 
     zoomImg.src = item.img;
-    zoomTitle.textContent = artworkLabel(item.name || activeFolderTitle || 'Preview foto', activeFolderTitle);
+    zoomTitle.textContent = artworkLabel(item.name || activeFolderTitle || pt('Preview Foto', 'Photo Preview'), activeFolderTitle);
     zoomCounter.textContent = `${activeIndex + 1} / ${activeGallery.length}`;
 
     if (item.bg) {
