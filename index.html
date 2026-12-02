@@ -4152,7 +4152,7 @@
   </style>
   <link rel="stylesheet" href="portfolio-gallery.css?v=4.0">
   <!-- Nara Creative Theme (loaded last to ensure overrides) -->
-  <link rel="stylesheet" href="nara-creative-theme.css?v=2.1">
+  <link rel="stylesheet" href="nara-creative-theme.css?v=2.2">
 </head>
 <body>
 <!-- Nara Creative: Custom Cursor -->
@@ -4177,9 +4177,9 @@
       <!-- Center Nav Links -->
       <nav class="nav-center floating-nav" aria-label="Main Navigation">
         <ul class="nav-list floating-nav-list">
-          <li><button class="nav-item-btn floating-nav-link active" data-target="home" aria-current="page" data-i18n="nav.home">Home</button></li>
-          <li><button class="nav-item-btn floating-nav-link" data-target="works" data-i18n="nav.portfolio">Portfolio</button></li>
-          <li><button class="nav-item-btn floating-nav-link" data-target="faq" data-i18n="nav.faq">FAQ</button></li>
+          <li><a href="#home" class="nav-item-btn floating-nav-link active" data-target="home" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="#portfolio" class="nav-item-btn floating-nav-link" data-target="works" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="#faq" class="nav-item-btn floating-nav-link" data-target="faq" data-i18n="nav.faq">FAQ</a></li>
         </ul>
       </nav>
 
@@ -4307,17 +4307,17 @@
           <p style="color:var(--muted); font-size:0.95rem; max-width:32rem; margin-top:0.5rem;" data-i18n="works.subtitle">Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, AI Visual Design, Advertising, YouTube, and Web &amp; Landing Pages.</p>
         </div>
 
-        <!-- Filter Buttons Bar -->
+        <!-- Filter Buttons Bar (Direct Shareable Links per Category) -->
         <div class="portfolio-filter reveal-fade-up">
-          <button class="filter-btn active" data-filter="all" data-i18n="filter.all">All Projects</button>
-          <button class="filter-btn" data-filter="video" data-i18n="filter.video">Video Editing</button>
-          <button class="filter-btn" data-filter="ai-ugc" data-i18n="filter.aiUgc">AI UGC Videos</button>
-          <button class="filter-btn" data-filter="ai-motion" data-i18n="filter.aiMotion">AI Motion Videos</button>
-          <button class="filter-btn" data-filter="design" data-i18n="filter.design">Graphic Design</button>
-          <button class="filter-btn" data-filter="ai-visual" data-i18n="filter.aiVisual">AI Visual Design</button>
-          <button class="filter-btn" data-filter="ads" data-i18n="filter.ads">Advertising</button>
-          <button class="filter-btn" data-filter="youtube" data-i18n="filter.youtube">YouTube</button>
-          <button class="filter-btn" data-filter="web" data-i18n="filter.web">Website &amp; Landing Pages</button>
+          <a href="#portfolio" class="filter-btn active" data-filter="all" data-i18n="filter.all">All Projects</a>
+          <a href="#video-editing" class="filter-btn" data-filter="video" data-i18n="filter.video">Video Editing</a>
+          <a href="#ai-ugc" class="filter-btn" data-filter="ai-ugc" data-i18n="filter.aiUgc">AI UGC Videos</a>
+          <a href="#ai-motion" class="filter-btn" data-filter="ai-motion" data-i18n="filter.aiMotion">AI Motion Videos</a>
+          <a href="#graphic-design" class="filter-btn" data-filter="design" data-i18n="filter.design">Graphic Design</a>
+          <a href="#ai-visual" class="filter-btn" data-filter="ai-visual" data-i18n="filter.aiVisual">AI Visual Design</a>
+          <a href="#advertising" class="filter-btn" data-filter="ads" data-i18n="filter.ads">Advertising</a>
+          <a href="#youtube" class="filter-btn" data-filter="youtube" data-i18n="filter.youtube">YouTube</a>
+          <a href="#website" class="filter-btn" data-filter="web" data-i18n="filter.web">Website &amp; Landing Pages</a>
         </div>
 
         <!-- Dynamic Grid of Project Cards (rendered via portfolio.js) -->
@@ -4369,7 +4369,7 @@
                       <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
                       <span class="service-focus-items" data-i18n="svc1.items">AI UGC Videos · Creative Production · Generative Visuals · Content Scaling</span>
                     </div>
-                    <a href="#works" class="service-explore-link service-filter-link" data-filter="ai-ugc">
+                    <a href="#ai-ugc" class="service-explore-link service-filter-link" data-filter="ai-ugc">
                       <span data-i18n="svc1.cta">Explore AI Works</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
@@ -4404,7 +4404,7 @@
                       <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
                       <span class="service-focus-items" data-i18n="svc2.items">Content Strategy · Social Media Management · Ad Campaigns · Performance Marketing</span>
                     </div>
-                    <a href="#works" class="service-explore-link service-filter-link" data-filter="ads">
+                    <a href="#advertising" class="service-explore-link service-filter-link" data-filter="ads">
                       <span data-i18n="svc2.cta">Explore Ad Campaigns</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
@@ -4439,7 +4439,7 @@
                       <span class="service-focus-label" data-i18n="services.pillars">Service Pillars:</span>
                       <span class="service-focus-items" data-i18n="svc3.items">Brand Identity · Visual Direction · Logo Systems · Brand Guidelines</span>
                     </div>
-                    <a href="#works" class="service-explore-link service-filter-link" data-filter="design">
+                    <a href="#graphic-design" class="service-explore-link service-filter-link" data-filter="design">
                       <span data-i18n="svc3.cta">Explore Branding Works</span>
                       <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
@@ -4976,7 +4976,7 @@
   <!-- ==========================================================================
        FOOTER (BLACK, CTA + COLUMNS + WATERMARK)
        ========================================================================== -->
-  <footer>
+  <footer id="contact">
     <div class="shell footer-shell">
       
       <!-- CTA Row -->
@@ -5012,7 +5012,7 @@
           <p class="footer-col-title" data-i18n="footer.colNav">Navigation</p>
           <ul class="footer-col-links">
             <li><a href="#home" class="animated-link"><span data-i18n="nav.home">Home</span></a></li>
-            <li><a href="#works" class="animated-link"><span data-i18n="nav.portfolio">Portfolio</span></a></li>
+            <li><a href="#portfolio" class="animated-link"><span data-i18n="nav.portfolio">Portfolio</span></a></li>
             <li><a href="#faq" class="animated-link"><span data-i18n="nav.faq">FAQ</span></a></li>
             <li><a href="https://wa.me/6285136393585" target="_blank" rel="noopener" class="animated-link"><span data-i18n="nav.contact">Contact</span></a></li>
           </ul>
@@ -5072,32 +5072,32 @@
       <!-- Left Column: Navigation Items -->
       <ul class="overlay-nav-list">
         <li>
-          <button class="overlay-nav-btn" data-target="home" style="transition-delay: 50ms;">
+          <a href="#home" class="overlay-nav-btn" data-target="home" style="transition-delay: 50ms;">
             <span class="overlay-idx">01</span>
             <span class="overlay-label" data-i18n="nav.home">Home</span>
             <span class="overlay-sublabel" data-i18n="nav.sub.home">Visual Experiences</span>
-          </button>
+          </a>
         </li>
         <li>
-          <button class="overlay-nav-btn" data-target="works" style="transition-delay: 100ms;">
+          <a href="#portfolio" class="overlay-nav-btn" data-target="works" style="transition-delay: 100ms;">
             <span class="overlay-idx">02</span>
             <span class="overlay-label" data-i18n="nav.portfolio">Portfolio</span>
             <span class="overlay-sublabel" data-i18n="nav.sub.works">Video, Design &amp; AI Works</span>
-          </button>
+          </a>
         </li>
         <li>
-          <button class="overlay-nav-btn" data-target="faq" style="transition-delay: 150ms;">
+          <a href="#faq" class="overlay-nav-btn" data-target="faq" style="transition-delay: 150ms;">
             <span class="overlay-idx">03</span>
             <span class="overlay-label" data-i18n="nav.faq">FAQ</span>
             <span class="overlay-sublabel" data-i18n="nav.sub.faq">Questions &amp; Answers</span>
-          </button>
+          </a>
         </li>
         <li>
-          <button class="overlay-nav-btn btn-open-modal" style="transition-delay: 200ms;">
+          <a href="#contact" class="overlay-nav-btn btn-open-modal" style="transition-delay: 200ms;">
             <span class="overlay-idx">04</span>
             <span class="overlay-label" data-i18n="nav.contact">Contact</span>
             <span class="overlay-sublabel" data-i18n="nav.sub.contact">WhatsApp &amp; Inquiries</span>
-          </button>
+          </a>
         </li>
       </ul>
 
@@ -5259,7 +5259,7 @@
   </div>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.2"></script>
+  <script src="js/portfolio.js?v=5.3"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js"></script>
@@ -5702,8 +5702,10 @@
     if (menuOpenBtn) menuOpenBtn.addEventListener('click', toggleNavMenu);
     if (menuCloseBtn) menuCloseBtn.addEventListener('click', closeNavMenu);
     if (overlayBrandBtn) {
-      overlayBrandBtn.addEventListener('click', () => {
+      overlayBrandBtn.addEventListener('click', (e) => {
+        e.preventDefault();
         closeNavMenu();
+        pushSectionHash('home');
         smoothScrollTo('home');
       });
     }
@@ -5714,11 +5716,33 @@
       });
     }
 
+    function setActiveNavTarget(targetId) {
+      document.querySelectorAll('.floating-nav-link').forEach(link => {
+        const isMatch = link.getAttribute('data-target') === targetId;
+        link.classList.toggle('active', isMatch);
+        if (isMatch) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    window.setActiveNavTarget = setActiveNavTarget;
+
+    function pushSectionHash(targetId) {
+      const slug = targetId === 'works' ? 'portfolio' : targetId;
+      if (!slug) return;
+      const desired = '#' + slug;
+      if (window.location.hash !== desired) {
+        try { history.pushState(null, '', desired); } catch (err) { window.location.hash = slug; }
+      }
+      setActiveNavTarget(targetId);
+    }
+
     document.querySelectorAll('.overlay-nav-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (e) => {
         closeNavMenu();
         const target = btn.getAttribute('data-target');
         if (target) {
+          e.preventDefault();
+          pushSectionHash(target);
           smoothScrollTo(target);
         }
       });
@@ -5829,8 +5853,10 @@
        ========================================================================== */
     const brandHomeBtn = document.getElementById('brand-home-btn');
     if (brandHomeBtn) {
-      brandHomeBtn.addEventListener('click', () => {
+      brandHomeBtn.addEventListener('click', (e) => {
+        e.preventDefault();
         closeNavMenu();
+        pushSectionHash('home');
         smoothScrollTo('home');
       });
     }
@@ -5838,8 +5864,9 @@
     document.querySelectorAll('[data-target]').forEach(btn => {
       btn.addEventListener('click', (e) => {
         const target = btn.getAttribute('data-target');
-        if (target && !btn.classList.contains('overlay-nav-btn')) {
+        if (target && !btn.classList.contains('overlay-nav-btn') && btn.id !== 'brand-home-btn' && !btn.classList.contains('overlay-brand-btn')) {
           e.preventDefault();
+          pushSectionHash(target);
           smoothScrollTo(target);
         }
       });

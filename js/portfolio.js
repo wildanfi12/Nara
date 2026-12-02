@@ -3482,16 +3482,92 @@ function initPortfolio() {
 
   if (!grid) return;
 
-  // Dynamic Breakpoint-aware initial & increment count
+  // Show up to 6 projects initially; categories with > 6 get View All / Show Less toggle
+  const INITIAL_VISIBLE_COUNT = 6;
   function getInitialCount() {
-    // Render the complete collection; image payloads stay lazy-loaded below the fold.
-    return PROJECTS.length;
+    return INITIAL_VISIBLE_COUNT;
   }
+
+  const DEFAULT_PAGE_TITLE = 'NARA — Visual Creative Agency | AI, Marketing & Branding';
+  const FILTER_TO_HASH = {
+    all: 'portfolio',
+    video: 'video-editing',
+    'ai-ugc': 'ai-ugc',
+    'ai-motion': 'ai-motion',
+    design: 'graphic-design',
+    'ai-visual': 'ai-visual',
+    ads: 'advertising',
+    youtube: 'youtube',
+    web: 'website'
+  };
+  const HASH_TO_FILTER = {
+    portfolio: 'all',
+    works: 'all',
+    all: 'all',
+    'all-projects': 'all',
+    'video-editing': 'video',
+    video: 'video',
+    'ai-ugc': 'ai-ugc',
+    'ai-ugc-videos': 'ai-ugc',
+    'ai-motion': 'ai-motion',
+    'ai-motion-videos': 'ai-motion',
+    'graphic-design': 'design',
+    design: 'design',
+    'ai-visual': 'ai-visual',
+    'ai-visual-design': 'ai-visual',
+    advertising: 'ads',
+    ads: 'ads',
+    youtube: 'youtube',
+    website: 'web',
+    web: 'web',
+    'landing-pages': 'web'
+  };
+  const SECTION_HASHES = {
+    home: 'home',
+    portfolio: 'works',
+    works: 'works',
+    services: 'services',
+    stats: 'stats',
+    tools: 'tools',
+    testimonials: 'testimonials',
+    faq: 'faq',
+    contact: 'contact'
+  };
 
   let visibleCount = getInitialCount();
   let currentFilter = 'all';
   let activeProject = null;
   let modalVideoObserver = null;
+
+  function setRouteHash(slug, push = true) {
+    if (!slug) return;
+    const desired = '#' + slug;
+    if (window.location.hash === desired) return;
+    try {
+      if (push) history.pushState(null, '', desired);
+      else history.replaceState(null, '', desired);
+    } catch (e) {
+      window.location.hash = slug;
+    }
+  }
+
+  function updateDocumentTitleForFilter(filter) {
+    if (!filter || filter === 'all') {
+      document.title = DEFAULT_PAGE_TITLE;
+      return;
+    }
+    const label = getCategoryLabel(filter, filter);
+    document.title = label + ' — NARA Creative';
+  }
+
+  function setActiveFilterPill(filter) {
+    filterBtns.forEach(b => {
+      const isMatch = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('active', isMatch);
+      if (isMatch) b.setAttribute('aria-current', 'true');
+      else b.removeAttribute('aria-current');
+    });
+  }
 
   function getLang() {
     return (window.NARA_LANG === 'id') ? 'id' : 'en';
@@ -4197,27 +4273,30 @@ function initPortfolio() {
     if (!showMoreWrap) return;
 
     const baseCount = getInitialCount();
-    const remaining = totalFiltered - visibleCount;
+    if (totalFiltered <= baseCount) {
+      showMoreWrap.innerHTML = '';
+      return;
+    }
 
-    if (remaining > 0) {
+    if (visibleCount < totalFiltered) {
       showMoreWrap.innerHTML = `
-        <button class="btn-show-more" id="btn-show-more">
-          <span>${pt("Tampilkan Lebih Banyak", "Show More")}</span>
-          <span class="show-more-count">(${remaining} ${pt("lainnya", "more")})</span>
+        <button type="button" class="btn-show-more" id="btn-show-more">
+          <span>${pt("Lihat Semua", "View All")}</span>
+          <span class="show-more-count">(${totalFiltered} ${pt("proyek", "projects")})</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M6 9l6 6 6-6"/></svg>
         </button>
       `;
       const btnMore = document.getElementById('btn-show-more');
       if (btnMore) {
         btnMore.addEventListener('click', () => {
-          visibleCount += baseCount;
+          visibleCount = totalFiltered;
           renderProjects(currentFilter, false);
         });
       }
-    } else if (visibleCount > baseCount && totalFiltered > baseCount) {
+    } else {
       showMoreWrap.innerHTML = `
-        <button class="btn-show-more btn-show-less" id="btn-show-less">
-          <span>${pt("Tampilkan Lebih Sedikit", "Show Less")}</span>
+        <button type="button" class="btn-show-more btn-show-less" id="btn-show-less">
+          <span>${pt("Lihat Sedikit", "Show Less")}</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M18 15l-6-6-6 6"/></svg>
         </button>
       `;
@@ -4231,15 +4310,13 @@ function initPortfolio() {
             if (typeof window.smoothScrollTo === 'function') {
               window.smoothScrollTo('works');
             } else if (window.lenis && typeof window.lenis.scrollTo === 'function') {
-              window.lenis.scrollTo(worksSec, { duration: 1.2 });
+              window.lenis.scrollTo(worksSec, { duration: 1.0 });
             } else {
               worksSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
           }
         });
       }
-    } else {
-      showMoreWrap.innerHTML = '';
     }
   }
 
@@ -4485,7 +4562,7 @@ function initPortfolio() {
   }
 
   // Render Project Cards - non-destructive DOM reconciliation
-  function renderProjects(filter = 'all', resetCount = true) {
+  function renderProjects(filter = 'all', resetCount = true, forceRerender = false) {
     const isCategoryChange = filter !== currentFilter;
     if (resetCount || isCategoryChange) {
       currentFilter = filter;
@@ -4510,7 +4587,7 @@ function initPortfolio() {
     }
     const targetCount = Math.min(visibleCount, filtered.length);
 
-    if (isCategoryChange || resetCount) {
+    if (isCategoryChange || resetCount || forceRerender) {
       grid.innerHTML = '';
       const fragment = document.createDocumentFragment();
       for (let i = 0; i < targetCount; i++) {
@@ -4537,13 +4614,18 @@ function initPortfolio() {
     setupVideoObserver();
   }
 
-  // Filter Buttons Click - always resets count on category switch
+  // Filter Buttons Click - resets count to 6 & updates shareable URL hash
   filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const filter = btn.getAttribute('data-filter');
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const filter = btn.getAttribute('data-filter') || 'all';
+      setActiveFilterPill(filter);
       renderProjects(filter, true);
+      setRouteHash(FILTER_TO_HASH[filter] || 'portfolio', true);
+      updateDocumentTitleForFilter(filter);
+      if (typeof window.setActiveNavTarget === 'function') {
+        window.setActiveNavTarget('works');
+      }
     });
   });
 
@@ -4572,10 +4654,13 @@ function initPortfolio() {
 
 
   // Modal Open Function for Brand Folders & Artwork Assets
-  function openModal(rawProject) {
+  function openModal(rawProject, skipHistory = false) {
     if (!modalBackdrop || !modalBody) return;
     const project = getLocalizedProject(rawProject);
     activeProject = rawProject;
+    if (!skipHistory && rawProject && rawProject.id) {
+      setRouteHash('project/' + rawProject.id, true);
+    }
 
     // Capture exact scroll position before opening modal
     const curY = (window.lenis && typeof window.lenis.scroll === 'number')
@@ -5107,10 +5192,14 @@ function initPortfolio() {
   });
 
   // Modal Close Function with Audio Leak Protection & Scroll Restoration
-  function closeModal() {
+  function closeModal(skipHistory = false) {
     if (!modalBackdrop) return;
+    const wasOpen = modalBackdrop.classList.contains('active');
     activeProject = null;
     modalBackdrop.classList.remove('active');
+    if (wasOpen && !skipHistory && /^#project\//i.test(window.location.hash)) {
+      setRouteHash(FILTER_TO_HASH[currentFilter] || 'portfolio', false);
+    }
 
     if (modalVideoObserver) {
       modalVideoObserver.disconnect();
@@ -5164,14 +5253,94 @@ function initPortfolio() {
   }
 
   window.refreshPortfolioLanguage = function() {
-    renderProjects(currentFilter, true);
+    renderProjects(currentFilter, false, true);
+    updateDocumentTitleForFilter(currentFilter);
     if (activeProject && modalBackdrop && modalBackdrop.classList.contains('active')) {
-      openModal(activeProject);
+      openModal(activeProject, true);
     }
   };
 
-  // Initial Render
-  renderProjects('all');
+  function scrollToSectionDeferred(sectionId) {
+    if (!sectionId) return;
+    setTimeout(() => {
+      if (typeof window.smoothScrollTo === 'function') {
+        window.smoothScrollTo(sectionId);
+      } else {
+        const el = document.getElementById(sectionId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 80);
+  }
+
+  function applyRouteFromUrl(isInitialLoad = false) {
+    const params = new URLSearchParams(window.location.search || '');
+    let rawHash = (window.location.hash || '').replace(/^#\/?/, '').trim();
+    if (!rawHash) {
+      if (params.get('project')) rawHash = 'project/' + params.get('project');
+      else if (params.get('category')) rawHash = params.get('category');
+      else if (params.get('page')) rawHash = params.get('page');
+    }
+    const lowerHash = rawHash.toLowerCase();
+
+    // 1. Direct Project Modal link (#project/<id>)
+    if (lowerHash.startsWith('project/')) {
+      const projectId = rawHash.slice('project/'.length).trim();
+      const targetProj = PROJECTS.find(p => p.id === projectId);
+      if (isInitialLoad) {
+        setActiveFilterPill('all');
+        renderProjects('all', true);
+      }
+      if (targetProj) {
+        if (typeof window.setActiveNavTarget === 'function') window.setActiveNavTarget('works');
+        scrollToSectionDeferred('works');
+        openModal(targetProj, true);
+        return;
+      }
+    }
+
+    // Close modal if user navigated back away from #project/<id>
+    if (modalBackdrop && modalBackdrop.classList.contains('active')) {
+      closeModal(true);
+    }
+
+    // 2. Direct Portfolio Category link (#video-editing, #ai-ugc, etc.)
+    if (lowerHash && Object.prototype.hasOwnProperty.call(HASH_TO_FILTER, lowerHash)) {
+      const targetFilter = HASH_TO_FILTER[lowerHash];
+      setActiveFilterPill(targetFilter);
+      renderProjects(targetFilter, true);
+      updateDocumentTitleForFilter(targetFilter);
+      if (typeof window.setActiveNavTarget === 'function') window.setActiveNavTarget('works');
+      if (isInitialLoad || lowerHash !== 'portfolio') {
+        scrollToSectionDeferred('works');
+      }
+      return;
+    }
+
+    // 3. Initial default load (no hash or section hash)
+    if (isInitialLoad) {
+      setActiveFilterPill('all');
+      renderProjects('all', true);
+      updateDocumentTitleForFilter('all');
+    }
+
+    // 4. Page / Section link (#home, #services, #faq, #contact, etc.)
+    if (lowerHash && SECTION_HASHES[lowerHash]) {
+      const sectionId = SECTION_HASHES[lowerHash];
+      document.title = DEFAULT_PAGE_TITLE;
+      if (typeof window.setActiveNavTarget === 'function') {
+        window.setActiveNavTarget(sectionId === 'home' || sectionId === 'works' || sectionId === 'faq' ? sectionId : '');
+      }
+      if (!isInitialLoad || sectionId !== 'home') {
+        scrollToSectionDeferred(sectionId);
+      }
+    }
+  }
+
+  window.addEventListener('hashchange', () => applyRouteFromUrl(false));
+  window.addEventListener('popstate', () => applyRouteFromUrl(false));
+
+  // Initial Render driven by URL route
+  applyRouteFromUrl(true);
 }
 
 if (document.readyState === 'loading') {
