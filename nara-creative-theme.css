@@ -2749,3 +2749,56 @@ body.dark-mode #project-modal {
   .es-spinner { animation: none; }
   .es-sheet-thumb, .es-step-btn, .es-close-btn, .es-action-btn, .es-playlist-item { transition: none !important; }
 }
+
+/* ==========================================================================
+   EDITORIAL STUDIO DRAFTING BACKGROUND LAYERING
+   Canvas sits strictly behind content (zero obstruction over cards/media)
+   ========================================================================== */
+#nara-studio-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+#home {
+  position: relative !important;
+  overflow: hidden !important;
+}
+#nara-hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  display: block;
+}
+#home .hero-shell {
+  position: relative;
+  z-index: 2;
+}
+
+main,
+footer#contact {
+  position: relative;
+  z-index: 1;
+}
+
+/* Transparent cream sections so the interactive drafting field lives cleanly behind content */
+#works,
+#works::before,
+#services,
+#stats,
+#tools,
+#faq,
+footer#contact {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+#works .project-card {
+  background: transparent !important;
+}

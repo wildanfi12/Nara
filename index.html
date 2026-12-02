@@ -4152,9 +4152,11 @@
   </style>
   <link rel="stylesheet" href="portfolio-gallery.css?v=5.0">
   <!-- Nara Creative Theme (loaded last to ensure overrides) -->
-  <link rel="stylesheet" href="nara-creative-theme.css?v=2.3">
+  <link rel="stylesheet" href="nara-creative-theme.css?v=2.4">
 </head>
 <body>
+<!-- Interactive Editorial Studio Drafting Field (Light Cream Sections) -->
+<canvas id="nara-studio-canvas" aria-hidden="true"></canvas>
 <!-- Nara Creative: Custom Cursor -->
 <div class="nc-cursor" id="nc-cursor"></div>
 <div class="nc-cursor-ring" id="nc-cursor-ring"></div>
@@ -4211,6 +4213,7 @@
 
     <!-- HERO SECTION (#home) -->
     <section id="home">
+      <canvas id="nara-hero-canvas" aria-hidden="true"></canvas>
       
       <!-- Hero Content Shell -->
       <div class="shell hero-shell">
@@ -5259,6 +5262,8 @@
 
   <!-- Portfolio Data & Render Script -->
   <script src="js/portfolio.js?v=6.0"></script>
+  <!-- Interactive Editorial Studio Drafting Background -->
+  <script src="js/studio-bg.js?v=1.0" defer></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js"></script>
