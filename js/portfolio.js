@@ -142,6 +142,90 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'ai-ugc-island-rituals',
+    title: 'Island Rituals',
+    category: 'ai-ugc',
+    categoryName: 'AI UGC Videos',
+    client: 'Island Rituals',
+    metric: '9 Video AI UGC Nail Serum',
+    thumbnail: 'assets/island-rituals/cover.jpg',
+    shortDesc: 'Koleksi 9 video AI UGC & product showcase estetis untuk Island Rituals Nail Serum dengan pencahayaan natural dan nuansa botanical lifestyle.',
+    fullDesc: 'Koleksi resmi 9 video AI UGC untuk Island Rituals Nail Serum yang menghadirkan demonstrasi pemakaian serum kuku natural, close-up tekstur aplikator kuas, pencahayaan matahari alami, serta ritme visual lifestyle yang hangat dan autentik untuk TikTok, Instagram Reels, dan Meta Ads.',
+    challenge: 'Menghasilkan variasi konten UGC perawatan kuku yang natural, estetis, dan konsisten memperlihatkan detail produk Island Rituals Nail Serum dalam format vertikal siap tayang.',
+    solution: 'Menggabungkan produksi video AI UGC fotorealistis bergaya botanical lifestyle dengan penekanan detail kemasan, gerakan aplikasi produk yang halus, serta pacing siap konversi.',
+    results: [
+      '9 variasi video AI UGC Island Rituals Nail Serum siap tayang',
+      'Visual tangan & pencahayaan natural yang tampak autentik layaknya syuting kreator asli',
+      'Optimal untuk kampanye TikTok, Instagram Reels & iklan Meta Ads'
+    ],
+    tools: [
+      'Kling AI',
+      'Runway Gen-3',
+      'Google Flow',
+      'Premiere Pro',
+      'CapCut Pro'
+    ],
+    bunnyVideoId: 'd47d2fd9-28d7-4941-a320-3d6438c682a0',
+    bunnyLibraryId: '756896',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/d47d2fd9-28d7-4941-a320-3d6438c682a0',
+    items: [
+      {
+        name: 'Island Rituals — AI UGC #1',
+        img: 'assets/island-rituals/island_1.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/d47d2fd9-28d7-4941-a320-3d6438c682a0',
+        desc: 'Island Rituals AI UGC #1 — Video showcase perawatan kuku Island Rituals Nail Serum.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #2',
+        img: 'assets/island-rituals/island_2.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/e89cb013-e3a5-43c5-9342-83a23e8fbadc',
+        desc: 'Island Rituals AI UGC #2 — Demonstrasi aplikasi kuas Island Rituals Nail Serum.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #3',
+        img: 'assets/island-rituals/island_3.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/abf8c6b8-1c1b-448d-ba5e-70aee0534aa7',
+        desc: 'Island Rituals AI UGC #3 — Close-up kemasan & botol Island Rituals Nail Serum.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #4',
+        img: 'assets/island-rituals/island_4.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/604d311c-1d10-45d5-9307-fd67f3062cf6',
+        desc: 'Island Rituals AI UGC #4 — Video UGC rutinitas perawatan kuku harian.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #5',
+        img: 'assets/island-rituals/island_5.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/3e0f82c8-6b16-4dd9-99a5-c11cc16bca3a',
+        desc: 'Island Rituals AI UGC #5 — Macro shot aplikasi serum pada kutikula dan kuku.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #6',
+        img: 'assets/island-rituals/island_6.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/1dacaccf-1a5c-4830-bd5b-c55640bfd56f',
+        desc: 'Island Rituals AI UGC #6 — Video UGC storytelling & hasil kilau alami kuku.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #7',
+        img: 'assets/island-rituals/island_7.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/1c2229a9-d1b8-4e60-a6a8-ae91628a1563',
+        desc: 'Island Rituals AI UGC #7 — Konten vertikal lifestyle estetis Island Rituals.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #8',
+        img: 'assets/island-rituals/island_8.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/e40bba1d-b2bf-47a5-9b05-2d82dceefe2e',
+        desc: 'Island Rituals AI UGC #8 — Demonstrasi ritual kecantikan kuku alami dengan pencahayaan lembut.'
+      },
+      {
+        name: 'Island Rituals — AI UGC #9',
+        img: 'assets/island-rituals/island_9.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/26456523-9337-4e3c-8ecd-4aa61ff57172',
+        desc: 'Island Rituals AI UGC #9 — Variasi kreatif UGC iklan digital Island Rituals Nail Serum.'
+      }
+    ]
+  },
+  {
     id: "motion-graphics-howell",
     title: "Howell",
     category: "ai-motion",
@@ -3603,6 +3687,17 @@ function initPortfolio() {
   }
 
   const EN_PROJECTS = {
+      "ai-ugc-island-rituals": {
+          "shortDesc": "9 aesthetic AI UGC & botanical lifestyle showcase videos for Island Rituals Nail Serum.",
+          "fullDesc": "Official collection of 9 AI-generated UGC videos for Island Rituals Nail Serum, showcasing sunlit natural nail-care rituals, macro brush-applicator demonstrations, crisp product packaging details, and warm editorial pacing built for TikTok, Instagram Reels, and Meta Ads.",
+          "challenge": "Producing realistic, sunlit botanical nail-care UGC variations at scale while keeping Island Rituals Nail Serum packaging and application details crisp and authentic.",
+          "solution": "Engineered photorealistic AI UGC lifestyle scenes with warm natural sunlight, clean macro brush shots, authentic hand movement, and conversion-oriented short-form pacing.",
+          "results": [
+              "9 ready-to-run AI UGC video variations for Island Rituals Nail Serum",
+              "Natural sunlit hand & botanical aesthetics indistinguishable from creator shoots",
+              "Optimized for TikTok, Instagram Reels & Meta Ads performance campaigns"
+          ]
+      },
       "ai-motion-pesan-dari-langit": {
           "shortDesc": "7 cinematic Generative AI motion storytelling videos for Pesan Dari Langit featuring atmospheric visual depth.",
           "fullDesc": "Official AI Motion Videos collection for Pesan Dari Langit, presenting 7 cinematic storytelling series crafted with atmospheric lighting, dynamic AI camera motion, cinematic color grading, and immersive sound design.",
