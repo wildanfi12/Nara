@@ -304,6 +304,108 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'ai-design-bluesportswear',
+    title: 'Bluesportswear',
+    category: 'ai-visual',
+    categoryName: 'AI Visual Design',
+    client: 'Bluesportswear',
+    metric: '15 AI Fashion Editorial Visuals',
+    thumbnail: 'assets/ai-bluesportswear/cover.jpg',
+    embedVideo: 'assets/ai-bluesportswear/bluesportswear_11.jpg',
+    shortDesc: 'Koleksi 15 visual fotografi editorial fashion & outdoor lifestyle berbasis Generative AI untuk Bluesportswear.',
+    fullDesc: 'Koleksi resmi 15 visual AI Visual Design untuk Bluesportswear yang menghadirkan fotografi editorial fashion kelas majalah — mulai dari jaket corduroy earth-tone, rajut musim dingin, hingga outerwear tahan cuaca di latar pegunungan berkabut dan jalanan Eropa dengan konsistensi model serta detail tekstur kain fotorealistis.',
+    challenge: 'Menciptakan 15 seri foto kampanye fashion outdoor dengan pencahayaan alami, tekstur bahan autentik (corduroy, knitwear, dan waterproof shell), serta konsistensi karakter tanpa biaya produksi pemotretan lintas negara.',
+    solution: 'Mengarahkan workflow Generative AI fotorealistis dengan kontrol komposisi editorial, tone warna natural, serta finishing ketajaman tinggi yang siap digunakan untuk katalog, media sosial, dan iklan digital.',
+    results: [
+      '15 visual fotografi editorial AI siap tayang untuk kampanye Bluesportswear',
+      'Konsistensi model & detail tekstur pakaian fotorealistis di beragam suasana',
+      'Siap pakai untuk lookbook digital, Instagram feed, website & materi iklan'
+    ],
+    tools: [
+      'Midjourney',
+      'Flux AI',
+      'Leonardo AI',
+      'Photoshop'
+    ],
+    items: [
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 01",
+                "img": "assets/ai-bluesportswear/bluesportswear_1.jpg",
+                "desc": "Bluesportswear AI Visual Design #1 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 02",
+                "img": "assets/ai-bluesportswear/bluesportswear_2.jpg",
+                "desc": "Bluesportswear AI Visual Design #2 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 03",
+                "img": "assets/ai-bluesportswear/bluesportswear_3.jpg",
+                "desc": "Bluesportswear AI Visual Design #3 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 04",
+                "img": "assets/ai-bluesportswear/bluesportswear_4.jpg",
+                "desc": "Bluesportswear AI Visual Design #4 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 05",
+                "img": "assets/ai-bluesportswear/bluesportswear_5.jpg",
+                "desc": "Bluesportswear AI Visual Design #5 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 06",
+                "img": "assets/ai-bluesportswear/bluesportswear_6.jpg",
+                "desc": "Bluesportswear AI Visual Design #6 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 07",
+                "img": "assets/ai-bluesportswear/bluesportswear_7.jpg",
+                "desc": "Bluesportswear AI Visual Design #7 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 08",
+                "img": "assets/ai-bluesportswear/bluesportswear_8.jpg",
+                "desc": "Bluesportswear AI Visual Design #8 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 09",
+                "img": "assets/ai-bluesportswear/bluesportswear_9.jpg",
+                "desc": "Bluesportswear AI Visual Design #9 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 10",
+                "img": "assets/ai-bluesportswear/bluesportswear_10.jpg",
+                "desc": "Bluesportswear AI Visual Design #10 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 11",
+                "img": "assets/ai-bluesportswear/bluesportswear_11.jpg",
+                "desc": "Bluesportswear AI Visual Design #11 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 12",
+                "img": "assets/ai-bluesportswear/bluesportswear_12.jpg",
+                "desc": "Bluesportswear AI Visual Design #12 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 13",
+                "img": "assets/ai-bluesportswear/bluesportswear_13.jpg",
+                "desc": "Bluesportswear AI Visual Design #13 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 14",
+                "img": "assets/ai-bluesportswear/bluesportswear_14.jpg",
+                "desc": "Bluesportswear AI Visual Design #14 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          },
+          {
+                "name": "Bluesportswear — AI Fashion Editorial 15",
+                "img": "assets/ai-bluesportswear/bluesportswear_15.jpg",
+                "desc": "Bluesportswear AI Visual Design #15 — Fotografi editorial fashion & outdoor lifestyle berbasis Generative AI."
+          }
+    ]
+  },
+  {
     id: "motion-graphics-howell",
     title: "Howell",
     category: "ai-motion",
@@ -3765,6 +3867,17 @@ function initPortfolio() {
   }
 
   const EN_PROJECTS = {
+      "ai-design-bluesportswear": {
+          "shortDesc": "15 photorealistic Generative AI fashion & outdoor editorial visuals crafted for Bluesportswear.",
+          "fullDesc": "Official 15-piece AI Visual Design lookbook for Bluesportswear delivering magazine-grade outdoor & street fashion photography—spanning earth-tone corduroy sets, speckled alpine knitwear, and misty-mountain technical outerwear with consistent talent identity and true-to-life fabric textures.",
+          "challenge": "Producing a cohesive 15-image outdoor fashion campaign across misty highlands and European streetscapes with realistic garment fabrics (corduroy, knitwear, waterproof shell) without international location shoots.",
+          "solution": "Directed a photorealistic Generative AI fashion workflow enforcing model consistency, natural overcast & sunlit lighting, crisp weave fidelity, and clean editorial color grading.",
+          "results": [
+              "15 campaign-ready AI fashion editorial visuals delivered for Bluesportswear",
+              "Consistent model identity & lifelike fabric texture across diverse settings",
+              "Ready for digital lookbooks, ecommerce storefronts, social feeds & paid ads"
+          ]
+      },
       "ai-ugc-blue-sportswear": {
           "shortDesc": "8 editorial AI UGC fashion & outdoor lifestyle videos for Blue Sportswear spanning earth-tone nature, Courchevel winter, and Parisian street style.",
           "fullDesc": "Official collection of 8 AI-generated UGC lookbook reels for Blue Sportswear, blending quiet-luxury outdoor styling, alpine winter escapes in Courchevel, riverside earth-tone moments, and chic Parisian street style tailored for Instagram Reels, TikTok, and Meta Ads.",
