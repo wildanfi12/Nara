@@ -226,6 +226,84 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'ai-ugc-blue-sportswear',
+    title: 'Blue Sportswear',
+    category: 'ai-ugc',
+    categoryName: 'AI UGC Videos',
+    client: 'Blue Sportswear',
+    metric: '8 Video AI UGC Fashion & Outdoor',
+    thumbnail: 'assets/blue-sportswear/cover.jpg',
+    shortDesc: 'Koleksi 8 video AI UGC fashion & outdoor lifestyle untuk Blue Sportswear dengan estetika earth-tone, alpine winter, dan Parisian street style.',
+    fullDesc: 'Koleksi resmi 8 video AI UGC untuk Blue Sportswear yang memadukan estetika quiet luxury outdoor, perjalanan musim dingin Courchevel, gaya kasual earth-tone di tepi sungai, hingga street style Parisian yang natural dan sinematik untuk kampanye Reels, TikTok, dan Meta Ads.',
+    challenge: 'Memproduksi konten lookbook & UGC fashion outdoor lintas lokasi (alam bebas, pegunungan salju Alpen, hingga jalanan kota Eropa) yang terasa autentik dan konsisten secara visual.',
+    solution: 'Merancang 8 seri video AI UGC editorial beresolusi tinggi dengan konsistensi karakter, tekstur rajut dan jaket yang realistis, tipografi serif elegan, serta transisi lifestyle yang mulus.',
+    results: [
+      '8 video AI UGC fashion & outdoor lifestyle Blue Sportswear siap tayang',
+      'Variasi latar lintas musim (outdoor alam, alpine winter & Parisian street style)',
+      'Optimal untuk kampanye brand awareness & iklan konversi Instagram Reels, TikTok & Meta Ads'
+    ],
+    tools: [
+      'Kling AI',
+      'Runway Gen-3',
+      'Google Flow',
+      'Premiere Pro',
+      'CapCut Pro'
+    ],
+    bunnyVideoId: 'a164ad6e-9b65-464a-a26a-8a62917e55ca',
+    bunnyLibraryId: '756896',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/a164ad6e-9b65-464a-a26a-8a62917e55ca',
+    items: [
+      {
+        name: 'Timeless Organic Aesthetic',
+        img: 'assets/blue-sportswear/blue_1.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/a164ad6e-9b65-464a-a26a-8a62917e55ca',
+        desc: 'Blue Sportswear AI UGC #1 — Timeless Organic Aesthetic Moment.'
+      },
+      {
+        name: 'Earth Tones Natural Flow',
+        img: 'assets/blue-sportswear/blue_2.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/b66290b5-eb39-4a27-8ca3-7630f6d42b97',
+        desc: 'Blue Sportswear AI UGC #2 — Earth Tones Natural Flow outdoor lifestyle.'
+      },
+      {
+        name: 'Alpine Winter Luxury Look',
+        img: 'assets/blue-sportswear/blue_3.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/5a1365e2-a106-487f-b6d3-dd1872403d12',
+        desc: 'Blue Sportswear AI UGC #3 — Alpine Winter Luxury Look.'
+      },
+      {
+        name: 'Cozy Chic Mountain Vibe',
+        img: 'assets/blue-sportswear/blue_4.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/a1cdad92-197c-41a0-836e-82fcbb4312be',
+        desc: 'Blue Sportswear AI UGC #4 — Cozy Chic Mountain Vibe.'
+      },
+      {
+        name: 'Courchevel Winter Little Moments',
+        img: 'assets/blue-sportswear/blue_5.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/861cb555-da65-4f6f-9062-4fea30f4c3f6',
+        desc: 'Blue Sportswear AI UGC #5 — Courchevel Winter Little Moments.'
+      },
+      {
+        name: 'Alpine Winter Outfit Diary',
+        img: 'assets/blue-sportswear/blue_6.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/d3b7a2d9-f0d5-4f77-9007-037d08b77d87',
+        desc: 'Blue Sportswear AI UGC #6 — Alpine Winter Outfit Diary.'
+      },
+      {
+        name: 'Chic Parisian Street Style',
+        img: 'assets/blue-sportswear/blue_7.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/b68b7aed-9e56-48ce-996c-3872b78d568b',
+        desc: 'Blue Sportswear AI UGC #7 — Chic Parisian Street Style.'
+      },
+      {
+        name: 'Elegance In Every Step',
+        img: 'assets/blue-sportswear/blue_8.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/d30392a9-7aa8-4470-8cb1-3765d8c1c40b',
+        desc: 'Blue Sportswear AI UGC #8 — Elegance In Every Step.'
+      }
+    ]
+  },
+  {
     id: "motion-graphics-howell",
     title: "Howell",
     category: "ai-motion",
@@ -3687,6 +3765,17 @@ function initPortfolio() {
   }
 
   const EN_PROJECTS = {
+      "ai-ugc-blue-sportswear": {
+          "shortDesc": "8 editorial AI UGC fashion & outdoor lifestyle videos for Blue Sportswear spanning earth-tone nature, Courchevel winter, and Parisian street style.",
+          "fullDesc": "Official collection of 8 AI-generated UGC lookbook reels for Blue Sportswear, blending quiet-luxury outdoor styling, alpine winter escapes in Courchevel, riverside earth-tone moments, and chic Parisian street style tailored for Instagram Reels, TikTok, and Meta Ads.",
+          "challenge": "Creating authentic multi-location fashion & outdoor UGC reels across forest streams, snowy alpine resorts, and European city streets with consistent talent and garment fidelity.",
+          "solution": "Produced 8 high-resolution editorial AI UGC reels featuring lifelike knitwear & outerwear textures, consistent model identity, refined serif overlays, and fluid lifestyle pacing.",
+          "results": [
+              "8 ready-to-launch AI UGC fashion & outdoor reels for Blue Sportswear",
+              "Multi-season settings spanning earth-tone nature, Alpine winter & Parisian streets",
+              "Built for brand storytelling & paid social campaigns on Reels, TikTok & Meta Ads"
+          ]
+      },
       "ai-ugc-island-rituals": {
           "shortDesc": "9 aesthetic AI UGC & botanical lifestyle showcase videos for Island Rituals Nail Serum.",
           "fullDesc": "Official collection of 9 AI-generated UGC videos for Island Rituals Nail Serum, showcasing sunlit natural nail-care rituals, macro brush-applicator demonstrations, crisp product packaging details, and warm editorial pacing built for TikTok, Instagram Reels, and Meta Ads.",
