@@ -2802,3 +2802,6 @@ footer#contact {
 #works .project-card {
   background: transparent !important;
 }
+.collection-open {
+  display: none !important;
+}

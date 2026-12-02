@@ -4829,7 +4829,6 @@ function initPortfolio() {
         ` : `
           <img src="${p.thumbnail}" alt="${pt('Pratinjau ', 'Preview ')}${projectTitle(p.title)}" ${loadingAttr} ${decodingAttr}${thumbImgStyle}>
         `}
-        <span class="collection-open" aria-hidden="true">↗</span>
       </div>
       <div class="project-content">
         <div class="collection-meta"><span>${getCategoryLabel(p.category, p.categoryName)}</span><span>${p.items?.length ? p.items.length + ' ' + pt('karya', 'works') : (p.internalProject ? 'Internal • VPS' : (p.websiteUrl ? pt('Website live', 'Live website') : pt('Lihat proyek', 'View project')))}</span></div>
