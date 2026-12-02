@@ -195,10 +195,10 @@
 
       if (isIndexContour || maxGlow > 0.14) {
         ctx.strokeStyle = `rgba(${opts.accentRgb}, ${activeAlpha.toFixed(3)})`;
-        ctx.lineWidth = isIndexContour ? (1.25 + maxGlow * 0.55) : (0.9 + maxGlow * 0.5);
+        ctx.lineWidth = isIndexContour ? (1.0 + maxGlow * 0.35) : (0.75 + maxGlow * 0.3);
       } else {
         ctx.strokeStyle = `rgba(${opts.baseRgb}, ${baseAlpha.toFixed(3)})`;
-        ctx.lineWidth = 0.85;
+        ctx.lineWidth = 0.7;
       }
       ctx.stroke();
 
@@ -208,7 +208,7 @@
         ctx.lineTo(ptsX[0], ptsY[0] + 54);
         ctx.closePath();
         const grad = ctx.createLinearGradient(0, baseY - 20, 0, baseY + 64);
-        grad.addColorStop(0, `rgba(${opts.accentRgb}, ${(0.032 + maxGlow * 0.025).toFixed(3)})`);
+        grad.addColorStop(0, `rgba(${opts.accentRgb}, ${(0.016 + maxGlow * 0.014).toFixed(3)})`);
         grad.addColorStop(1, `rgba(${opts.accentRgb}, 0)`);
         ctx.fillStyle = grad;
         ctx.fill();
@@ -231,14 +231,14 @@
       tilt: -72,
       speed: 0.24,
       radius: 265,
-      strength: 46,
+      strength: 44,
       scrollOffset: Math.min(rect.top * -0.09, 90),
       baseRgb: '245, 241, 233',
       accentRgb: '212, 168, 114',
-      minorAlpha: 0.085,
-      indexAlpha: 0.18,
-      glowBoost: 0.28,
-      maxAlpha: 0.46,
+      minorAlpha: 0.042,
+      indexAlpha: 0.09,
+      glowBoost: 0.14,
+      maxAlpha: 0.22,
       silkFill: true
     }, now);
   }
@@ -255,14 +255,14 @@
       tilt: 56,
       speed: 0.16,
       radius: 235,
-      strength: 38,
+      strength: 36,
       scrollOffset: scrollShift,
       baseRgb: '40, 40, 33',
       accentRgb: '115, 83, 50',
-      minorAlpha: 0.055,
-      indexAlpha: 0.12,
-      glowBoost: 0.22,
-      maxAlpha: 0.34,
+      minorAlpha: 0.026,
+      indexAlpha: 0.058,
+      glowBoost: 0.10,
+      maxAlpha: 0.155,
       silkFill: false
     }, now);
   }
